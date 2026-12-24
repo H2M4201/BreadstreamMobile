@@ -37,13 +37,7 @@ const cardProvider = 'paddle_sandbox';
 String localeCurrency() => i18n.isVietnamese ? 'VND' : 'USD';
 
 /// Brand names, so no translation; unknown tiers fall back to their id.
-const _planNames = {
-  'free': 'Free',
-  'starter': 'Starter',
-  'standard': 'Standard',
-  'pro': 'Pro',
-  'business': 'Business',
-};
+const _planNames = {'free': 'Free', 'starter': 'Starter', 'standard': 'Standard', 'pro': 'Pro', 'business': 'Business'};
 
 String planName(String tier) => _planNames[tier] ?? tier;
 

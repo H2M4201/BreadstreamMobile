@@ -1,0 +1,95 @@
+# Strings that exist only in the mobile app. The rest come from messages.po,
+# copied from the web app.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Viewer"
+msgstr "Viewer"
+
+msgid "Select server"
+msgstr "Select server"
+
+msgid "Open an invite link"
+msgstr "Open an invite link"
+
+msgid "Open"
+msgstr "Open"
+
+msgid "Previous page"
+msgstr "Previous page"
+
+msgid "Next page"
+msgstr "Next page"
+
+msgid "Suspended"
+msgstr "Suspended"
+
+msgid "All"
+msgstr "All"
+
+msgid "{n} active"
+msgstr "{n} active"
+
+msgid "{n} offline"
+msgstr "{n} offline"
+
+msgid "{n} processing"
+msgstr "{n} processing"
+
+msgid "1 destination"
+msgstr "1 destination"
+
+msgid "{0} destinations"
+msgstr "{0} destinations"
+
+msgid "Pay with {name}"
+msgstr "Pay with {name}"
+
+msgid "Sign in with Kinde"
+msgstr "Sign in with Kinde"
+
+msgid "Upload video"
+msgstr "Upload video"
+
+msgid "{0} not supported"
+msgstr "{0} not supported"
+
+msgid "Reconnecting"
+msgstr "Reconnecting"
+
+msgid "Connecting"
+msgstr "Connecting"
+
+msgid "Encoder"
+msgstr "Encoder"
+
+msgid "VOD playout"
+msgstr "VOD playout"
+
+msgid "Too many people are previewing this stream right now. Try again in a moment."
+msgstr "Too many people are previewing this stream right now. Try again in a moment."
+
+msgid "Preview session could not be renewed."
+msgstr "Preview session could not be renewed."
+
+msgid "Playback error"
+msgstr "Playback error"
+
+msgid "Loading stream..."
+msgstr "Loading stream..."
+
+msgid "Unmute"
+msgstr "Unmute"
+
+msgid "Mute"
+msgstr "Mute"
+
+msgid "Light mode"
+msgstr "Light mode"
+
+msgid "Dark mode"
+msgstr "Dark mode"

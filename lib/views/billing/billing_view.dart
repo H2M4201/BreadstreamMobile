@@ -277,17 +277,11 @@ class _BillingViewState extends State<BillingView> {
           ),
         ),
       for (final (label, color, _, _, left) in segments)
-        Row(
-          spacing: 8,
-          children: [Dot(color, size: 10), Muted('$label: ${gb(left)} ${t('available')}', size: 12)],
-        ),
+        Row(spacing: 8, children: [Dot(color, size: 10), Muted('$label: ${gb(left)} ${t('available')}', size: 12)]),
       if (free > 0) ...[
         Row(
           spacing: 8,
-          children: [
-            Dot(c.textDim, size: 10),
-            Muted('${t('Free (same server)')}: ${formatBytes(free)}', size: 12),
-          ],
+          children: [Dot(c.textDim, size: 10), Muted('${t('Free (same server)')}: ${formatBytes(free)}', size: 12)],
         ),
         Muted(
           t('Traffic between projects on the same server never leaves it, so it is not billed.'),
@@ -340,8 +334,7 @@ class _BillingViewState extends State<BillingView> {
                     borderRadius: BorderRadius.circular(3),
                     backgroundColor: c.surfaceBorder,
                   ),
-                  if (r.freeBytes > 0)
-                    Muted(t('{0} free (same server)', {'0': formatBytes(r.freeBytes)}), size: 11),
+                  if (r.freeBytes > 0) Muted(t('{0} free (same server)', {'0': formatBytes(r.freeBytes)}), size: 11),
                 ],
               ),
           ],

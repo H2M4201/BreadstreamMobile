@@ -342,12 +342,8 @@ class _MainViewState extends State<MainView> with WidgetsBindingObserver {
         context: context,
         builder: (_) => SchedulePlayoutDialog(
           vod: vod,
-          onSchedule: (at, loop) => _createPlayout(
-            loop,
-            at,
-            done: t('VOD playout scheduled'),
-            failed: t('Failed to schedule playout'),
-          ),
+          onSchedule: (at, loop) =>
+              _createPlayout(loop, at, done: t('VOD playout scheduled'), failed: t('Failed to schedule playout')),
         ),
       ),
     );
@@ -383,12 +379,8 @@ class _MainViewState extends State<MainView> with WidgetsBindingObserver {
   void _openSettings(Project project) => unawaited(
     showDialog<void>(
       context: context,
-      builder: (_) => StreamSettingsDialog(
-        project: project,
-        servers: _servers,
-        selectedServer: _selectedServer,
-        live: _live,
-      ),
+      builder: (_) =>
+          StreamSettingsDialog(project: project, servers: _servers, selectedServer: _selectedServer, live: _live),
     ),
   );
 
@@ -444,12 +436,8 @@ class _MainViewState extends State<MainView> with WidgetsBindingObserver {
       playoutServer: _playoutServer,
       onPlayoutServerChange: (v) => _set(() => _playoutServer = v),
       playoutActive: _playoutActive,
-      onLiveNow: (loop) => _createPlayout(
-        loop,
-        DateTime.now(),
-        done: t('VOD playout started'),
-        failed: t('Failed to start playout'),
-      ),
+      onLiveNow: (loop) =>
+          _createPlayout(loop, DateTime.now(), done: t('VOD playout started'), failed: t('Failed to start playout')),
       onSchedule: _openSchedule,
       onStopPlayout: _stopPlayout,
     ),
@@ -525,10 +513,7 @@ class _MainViewState extends State<MainView> with WidgetsBindingObserver {
     final source = !_isLive || _tab == _LiveTab.source;
     // (tab, vod input) for each section.
     final sections = <((_LiveTab, bool), String)>[
-      if (_isLive) ...[
-        ((_LiveTab.preview, false), t('Preview')),
-        ((_LiveTab.analytics, false), t('Live stats')),
-      ],
+      if (_isLive) ...[((_LiveTab.preview, false), t('Preview')), ((_LiveTab.analytics, false), t('Live stats'))],
       ((_LiveTab.source, false), t('Encoder')),
       ((_LiveTab.source, true), t('VOD playout')),
     ];
@@ -544,9 +529,7 @@ class _MainViewState extends State<MainView> with WidgetsBindingObserver {
         ],
       );
     } else {
-      body = _scroll(
-        stacked ? Gap(gap: 16, children: [_content(project), _outputs()]) : _content(project),
-      );
+      body = _scroll(stacked ? Gap(gap: 16, children: [_content(project), _outputs()]) : _content(project));
     }
     return Column(
       children: [

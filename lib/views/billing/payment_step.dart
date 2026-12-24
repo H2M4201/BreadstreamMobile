@@ -49,9 +49,10 @@ class _PaymentStepState extends State<PaymentStep> {
   }
 
   Future<void> _checkout(PaymentProviderIntent intent) async {
-    final status = await Navigator.of(context, rootNavigator: true).push<String>(
-      MaterialPageRoute(fullscreenDialog: true, builder: (_) => CheckoutPage(intent: intent)),
-    );
+    final status = await Navigator.of(
+      context,
+      rootNavigator: true,
+    ).push<String>(MaterialPageRoute(fullscreenDialog: true, builder: (_) => CheckoutPage(intent: intent)));
     if (status != null && status.isNotEmpty && mounted) Navigator.pop(context, status);
   }
 
@@ -66,11 +67,7 @@ class _PaymentStepState extends State<PaymentStep> {
         else if (intent == null)
           const CenteredSpinner()
         else if (intent.crypto case final crypto?)
-          UsdtPaymentStep(
-            orderId: intent.orderId,
-            crypto: crypto,
-            onPaid: () => Navigator.pop(context, 'success'),
-          )
+          UsdtPaymentStep(orderId: intent.orderId, crypto: crypto, onPaid: () => Navigator.pop(context, 'success'))
         else
           FilledButton(
             onPressed: () => _checkout(intent),

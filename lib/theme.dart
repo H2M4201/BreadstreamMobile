@@ -4,8 +4,10 @@ import 'theme/palette.dart';
 
 ThemeData _makeTheme(Brightness mode) {
   final c = mode == Brightness.dark ? darkScheme : lightScheme;
-  OutlineInputBorder border(Color color, [double width = 1]) =>
-      OutlineInputBorder(borderRadius: BorderRadius.circular(9), borderSide: BorderSide(color: color, width: width));
+  OutlineInputBorder border(Color color, [double width = 1]) => OutlineInputBorder(
+    borderRadius: BorderRadius.circular(9),
+    borderSide: BorderSide(color: color, width: width),
+  );
   final buttonShape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(9));
   const buttonText = TextStyle(fontWeight: FontWeight.w700, fontSize: 14);
   return ThemeData(
@@ -33,12 +35,15 @@ ThemeData _makeTheme(Brightness mode) {
       outlineVariant: c.surfaceBorder,
       surfaceTint: Colors.transparent,
     ),
-    textTheme: Typography.material2021()
-        .white
+    textTheme: Typography.material2021().white
         .apply(bodyColor: c.text, displayColor: c.text)
         .copyWith(bodyMedium: TextStyle(color: c.text, fontSize: 14)),
-    filledButtonTheme: FilledButtonThemeData(style: FilledButton.styleFrom(shape: buttonShape, textStyle: buttonText)),
-    textButtonTheme: TextButtonThemeData(style: TextButton.styleFrom(shape: buttonShape, textStyle: buttonText)),
+    filledButtonTheme: FilledButtonThemeData(
+      style: FilledButton.styleFrom(shape: buttonShape, textStyle: buttonText),
+    ),
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(shape: buttonShape, textStyle: buttonText),
+    ),
     outlinedButtonTheme: OutlinedButtonThemeData(
       style: OutlinedButton.styleFrom(
         shape: buttonShape,

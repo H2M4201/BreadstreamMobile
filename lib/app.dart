@@ -67,9 +67,11 @@ class _BreadstreamAppState extends State<BreadstreamApp> {
 
   Future<void> _boot() async {
     try {
-      final config =
-          await API(getAccessToken: () async => null, client: _client, origin: widget.origin).get('/public-config')
-              as Json;
+      final config = await API(
+        getAccessToken: () async => null,
+        client: _client,
+        origin: widget.origin,
+      ).get('/public-config') as Json;
       final (domain, clientId) = (config.str('kindeDomain'), config.str('kindeClientId'));
       final kinde =
           widget.createKinde?.call(domain, clientId) ??

@@ -48,9 +48,7 @@ class BottomNav extends StatelessWidget {
         child: NavigationBar(
           selectedIndex: index < 0 ? 0 : index,
           onDestinationSelected: (i) => context.go(items[i].$1),
-          destinations: [
-            for (final (_, label, icon) in items) NavigationDestination(icon: Icon(icon), label: label),
-          ],
+          destinations: [for (final (_, label, icon) in items) NavigationDestination(icon: Icon(icon), label: label)],
         ),
       ),
     );

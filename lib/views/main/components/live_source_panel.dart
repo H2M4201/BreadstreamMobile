@@ -20,8 +20,7 @@ String ingestUrl(DataPlane? dp, String protocol) => switch (protocol) {
 };
 
 /// The credential the encoder sends: SRT carries it inside a stream id.
-String ingestKey(String streamKey, String protocol) =>
-    protocol == 'srt' ? '#!::r=$streamKey,m=publish' : streamKey;
+String ingestKey(String streamKey, String protocol) => protocol == 'srt' ? '#!::r=$streamKey,m=publish' : streamKey;
 
 class LiveSourcePanel extends StatefulWidget {
   const LiveSourcePanel({
@@ -98,11 +97,7 @@ class _LiveSourcePanelState extends State<LiveSourcePanel> {
         ),
         Segments(
           expand: true,
-          options: [
-            ('rtmp', 'RTMP'),
-            ('rtmps', 'RTMPS'),
-            ('srt', srtAllowed ? 'SRT (BETA)' : 'SRT 🔒'),
-          ],
+          options: [('rtmp', 'RTMP'), ('rtmps', 'RTMPS'), ('srt', srtAllowed ? 'SRT (BETA)' : 'SRT 🔒')],
           value: _proto,
           onChanged: (v) => setState(() => _proto = v),
         ),

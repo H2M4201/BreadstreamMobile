@@ -48,7 +48,10 @@ class CardGrid extends StatelessWidget {
   @override
   Widget build(BuildContext context) => LayoutBuilder(
     builder: (context, box) {
-      final columns = ((box.maxWidth + gap) / (minWidth + gap)).floor().clamp(1, children.isEmpty ? 1 : children.length);
+      final columns = ((box.maxWidth + gap) / (minWidth + gap)).floor().clamp(
+        1,
+        children.isEmpty ? 1 : children.length,
+      );
       return Column(
         spacing: gap,
         children: [

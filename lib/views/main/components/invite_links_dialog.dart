@@ -110,10 +110,7 @@ class _InviteLinksDialogState extends State<InviteLinksDialog> {
               child: CopyField(label: t('New invite link created'), value: inviteUrl(_token!)),
             ),
           Strong(t('Active links')),
-          if (_loading)
-            const CenteredSpinner(padding: 12)
-          else if (_links.isEmpty)
-            Muted(t('No invite links yet')),
+          if (_loading) const CenteredSpinner(padding: 12) else if (_links.isEmpty) Muted(t('No invite links yet')),
           for (final link in _links) _row(link),
         ],
       ),

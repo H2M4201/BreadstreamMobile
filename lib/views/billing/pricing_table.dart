@@ -97,11 +97,7 @@ class _PricingTableState extends State<PricingTable> {
           value: _period,
           onChanged: _choosePeriod,
         ),
-        CurrencySwitch(
-          entries: _prices,
-          selected: entry?.provider,
-          onChanged: (v) => setState(() => _provider = v),
-        ),
+        CurrencySwitch(entries: _prices, selected: entry?.provider, onChanged: (v) => setState(() => _provider = v)),
         PageState(
           loading: _loading,
           error: _failed,
@@ -114,8 +110,7 @@ class _PricingTableState extends State<PricingTable> {
               children: [
                 for (final tier in pricing.tiers)
                   if (rows[tier] case final row?) _card(tier, row, entry),
-                if (pricing.currencies.isEmpty)
-                  Muted(t('Online payment is not open yet.'), align: TextAlign.center),
+                if (pricing.currencies.isEmpty) Muted(t('Online payment is not open yet.'), align: TextAlign.center),
               ],
             );
           },

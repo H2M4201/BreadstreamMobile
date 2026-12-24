@@ -13,7 +13,9 @@ class FlagImage extends StatelessWidget {
     final fallback = SizedBox(
       width: size,
       height: size * 0.75,
-      child: Center(child: Text('🌐', style: TextStyle(fontSize: size * 0.5))),
+      child: Center(
+        child: Text('🌐', style: TextStyle(fontSize: size * 0.5)),
+      ),
     );
     final cc = code?.toLowerCase();
     if (cc == null || cc.isEmpty || cc == 'global') return fallback;

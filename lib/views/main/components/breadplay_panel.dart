@@ -118,9 +118,7 @@ class _BreadPlayPanelState extends State<BreadPlayPanel> {
     return Gap(
       gap: 16,
       children: [
-        Panel(
-          child: Gap(children: [Strong(t('Encoder connection'), size: 15), widget.source]),
-        ),
+        Panel(child: Gap(children: [Strong(t('Encoder connection'), size: 15), widget.source])),
         Panel(
           child: Gap(
             gap: 14,

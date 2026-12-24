@@ -140,9 +140,7 @@ class _HLSPlayerState extends State<HLSPlayer> with WidgetsBindingObserver {
       case PlaybackFailure.tooManyViewers:
         // The cap is per stream, shared across every project member, so the
         // open sessions may well belong to a colleague.
-        setState(
-          () => _error = t('Too many people are previewing this stream right now. Try again in a moment.'),
-        );
+        setState(() => _error = t('Too many people are previewing this stream right now. Try again in a moment.'));
       case PlaybackFailure.retry:
         // Right after a VOD playout starts the data plane is still downloading
         // the file and the playlist 404s for a while.
@@ -197,10 +195,7 @@ class _HLSPlayerState extends State<HLSPlayer> with WidgetsBindingObserver {
 
   Future<void> _fullscreen() async {
     await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
-    await SystemChrome.setPreferredOrientations([
-      DeviceOrientation.landscapeLeft,
-      DeviceOrientation.landscapeRight,
-    ]);
+    await SystemChrome.setPreferredOrientations([DeviceOrientation.landscapeLeft, DeviceOrientation.landscapeRight]);
     if (mounted) {
       await Navigator.of(context, rootNavigator: true).push(
         MaterialPageRoute<void>(
@@ -211,9 +206,8 @@ class _HLSPlayerState extends State<HLSPlayer> with WidgetsBindingObserver {
               onTap: () => Navigator.pop(context),
               child: ValueListenableBuilder(
                 valueListenable: _controller,
-                builder: (_, controller, _) => controller == null
-                    ? const Center(child: Spinner())
-                    : SizedBox.expand(child: _video(controller)),
+                builder: (_, controller, _) =>
+                    controller == null ? const Center(child: Spinner()) : SizedBox.expand(child: _video(controller)),
               ),
             ),
           ),
@@ -225,10 +219,7 @@ class _HLSPlayerState extends State<HLSPlayer> with WidgetsBindingObserver {
   }
 
   Widget _video(VideoPlayerController controller) => Center(
-    child: AspectRatio(
-      aspectRatio: controller.value.aspectRatio,
-      child: VideoPlayer(controller),
-    ),
+    child: AspectRatio(aspectRatio: controller.value.aspectRatio, child: VideoPlayer(controller)),
   );
 
   @override
@@ -278,11 +269,7 @@ class _HLSPlayerState extends State<HLSPlayer> with WidgetsBindingObserver {
                       value.isPlaying ? Icons.pause : Icons.play_arrow,
                       _togglePlay,
                     ),
-                    control(
-                      _muted ? t('Unmute') : t('Mute'),
-                      _muted ? Icons.volume_off : Icons.volume_up,
-                      _toggleMute,
-                    ),
+                    control(_muted ? t('Unmute') : t('Mute'), _muted ? Icons.volume_off : Icons.volume_up, _toggleMute),
                     const Spacer(),
                     control(t('Fullscreen'), Icons.fullscreen, _fullscreen),
                   ],

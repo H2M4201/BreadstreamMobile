@@ -73,10 +73,7 @@ class _ConfirmButton extends StatelessWidget {
     onPressed: onPressed,
     style: switch (tone) {
       ConfirmTone.info => null,
-      ConfirmTone.warning => FilledButton.styleFrom(
-        backgroundColor: context.c.warning,
-        foregroundColor: Colors.black,
-      ),
+      ConfirmTone.warning => FilledButton.styleFrom(backgroundColor: context.c.warning, foregroundColor: Colors.black),
       ConfirmTone.danger => FilledButton.styleFrom(backgroundColor: context.c.danger, foregroundColor: Colors.white),
     },
     child: Text(label ?? (tone == ConfirmTone.danger ? t('Delete') : t('Confirm'))),

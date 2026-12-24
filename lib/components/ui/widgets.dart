@@ -425,9 +425,7 @@ class _BusyButtonState extends State<BusyButton> {
     return switch (widget.variant) {
       BusyVariant.filled => FilledButton(
         onPressed: onPressed,
-        style: color == null
-            ? null
-            : FilledButton.styleFrom(backgroundColor: color, foregroundColor: Colors.white),
+        style: color == null ? null : FilledButton.styleFrom(backgroundColor: color, foregroundColor: Colors.white),
         child: child,
       ),
       BusyVariant.outlined => OutlinedButton(
@@ -528,7 +526,9 @@ class InlineAlert extends StatelessWidget {
     ),
     child: Row(
       children: [
-        Expanded(child: Text(text, style: TextStyle(fontSize: 13, color: color))),
+        Expanded(
+          child: Text(text, style: TextStyle(fontSize: 13, color: color)),
+        ),
         ?action,
       ],
     ),
@@ -550,7 +550,14 @@ class Gap extends StatelessWidget {
 
 /// Scrolling page body with pull-to-refresh and a title row.
 class PageBody extends StatelessWidget {
-  const PageBody({super.key, required this.title, required this.children, this.onRefresh, this.trailing, this.subtitle});
+  const PageBody({
+    super.key,
+    required this.title,
+    required this.children,
+    this.onRefresh,
+    this.trailing,
+    this.subtitle,
+  });
 
   final String title;
   final String? subtitle;
@@ -569,12 +576,7 @@ class PageBody extends StatelessWidget {
             Expanded(
               child: Text(
                 title,
-                style: TextStyle(
-                  fontSize: 24,
-                  fontWeight: FontWeight.w700,
-                  letterSpacing: -0.8,
-                  color: context.c.text,
-                ),
+                style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700, letterSpacing: -0.8, color: context.c.text),
               ),
             ),
             ?trailing,

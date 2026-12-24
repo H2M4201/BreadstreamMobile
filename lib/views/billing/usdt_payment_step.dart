@@ -92,10 +92,7 @@ class _UsdtPaymentStepState extends State<UsdtPaymentStep> {
       gap: 14,
       children: [
         Strong(t('Pay with USDT'), size: 17),
-        InlineAlert(
-          t('Network: TRON (TRC20) only — sending on another network loses the funds.'),
-          color: c.warning,
-        ),
+        InlineAlert(t('Network: TRON (TRC20) only — sending on another network loses the funds.'), color: c.warning),
         Muted(t('Send exactly the amount below — a different amount loses the funds too.')),
         CopyField(value: widget.crypto.amount, label: t('Amount (USDT)')),
         CopyField(value: widget.crypto.address, label: t('TRC20 address')),

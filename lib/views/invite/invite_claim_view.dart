@@ -88,10 +88,7 @@ class _InviteClaimViewState extends State<InviteClaimView> {
           children: [
             Strong(t('Already a Member'), color: c.success),
             Text(t('You are already a member of {projectName}.', {'projectName': p.projectName})),
-            FilledButton(
-              onPressed: () => context.go('/projects/${p.projectId}'),
-              child: Text(t('Open Project')),
-            ),
+            FilledButton(onPressed: () => context.go('/projects/${p.projectId}'), child: Text(t('Open Project'))),
           ],
         ),
       );
@@ -109,7 +106,9 @@ class _InviteClaimViewState extends State<InviteClaimView> {
               Expanded(
                 child: OutlinedButton(onPressed: () => context.go('/projects'), child: Text(t('Cancel'))),
               ),
-              Expanded(child: BusyButton(label: t('Confirm'), onPressed: _accept)),
+              Expanded(
+                child: BusyButton(label: t('Confirm'), onPressed: _accept),
+              ),
             ],
           ),
           if (_error != null) Muted(_error!, color: c.danger),

@@ -271,10 +271,7 @@ class _StorageViewState extends State<StorageView> {
         error: _error,
         onRetry: _retry,
         isEmpty: _recordings.isEmpty,
-        empty: EmptyState(
-          title: t('No recordings yet'),
-          body: t('Enable recording on a live stream to save it here.'),
-        ),
+        empty: EmptyState(title: t('No recordings yet'), body: t('Enable recording on a live stream to save it here.')),
         builder: (_) => Gap(
           gap: 10,
           children: [

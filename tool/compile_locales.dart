@@ -42,8 +42,9 @@ Map<String, String> parsePo(String source) {
 void main() {
   for (final lang in ['en', 'vi']) {
     final merged = <String, String>{};
-    final files = Directory('lib/locales/$lang').listSync().whereType<File>().where((f) => f.path.endsWith('.po')).toList()
-      ..sort((a, b) => a.path.compareTo(b.path));
+    final files =
+        Directory('lib/locales/$lang').listSync().whereType<File>().where((f) => f.path.endsWith('.po')).toList()
+          ..sort((a, b) => a.path.compareTo(b.path));
     for (final f in files) {
       merged.addAll(parsePo(f.readAsStringSync()));
     }

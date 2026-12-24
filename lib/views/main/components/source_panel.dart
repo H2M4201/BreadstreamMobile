@@ -153,12 +153,7 @@ class _SourcePanelState extends State<SourcePanel> {
               onChanged: (v) => _minutes = (int.tryParse(v) ?? 1).clamp(1, 1 << 31),
             ),
           if (widget.playoutActive)
-            BusyButton(
-              label: t('Stop VOD'),
-              icon: Icons.stop,
-              color: c.danger,
-              onPressed: widget.onStopPlayout,
-            )
+            BusyButton(label: t('Stop VOD'), icon: Icons.stop, color: c.danger, onPressed: widget.onStopPlayout)
           else
             Row(
               spacing: 8,

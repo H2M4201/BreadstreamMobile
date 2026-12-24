@@ -35,7 +35,10 @@ GoRouter createRouter({String initialLocation = '/'}) {
     onException: (_, _, router) => router.go('/'),
     routes: [
       ShellRoute(
-        pageBuilder: (_, state, child) => NoTransitionPage(key: state.pageKey, child: Gate(child: child)),
+        pageBuilder: (_, state, child) => NoTransitionPage(
+          key: state.pageKey,
+          child: Gate(child: child),
+        ),
         routes: [
           page(
             '/invite/:token',

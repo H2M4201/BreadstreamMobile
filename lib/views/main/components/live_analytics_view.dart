@@ -108,11 +108,7 @@ class _LiveAnalyticsViewState extends State<LiveAnalyticsView> {
                     (t('RTT'), _rtt(i.rttMs), _warn(i.rttMs, 100)),
                     (t('Dropped'), _dropped(i.droppedFrames), _warn(i.droppedFrames, 0)),
                   ],
-                  (
-                    t('Health'),
-                    connected ? t('Connected') : t('Disconnected'),
-                    connected ? c.success : c.textDim,
-                  ),
+                  (t('Health'), connected ? t('Connected') : t('Disconnected'), connected ? c.success : c.textDim),
                 ]),
               ),
           ],
@@ -146,10 +142,7 @@ class _LiveAnalyticsViewState extends State<LiveAnalyticsView> {
     // of a misleading "Healthy".
     if (d.status == 'unsupported_codec') {
       final short = shortCodec(widget.session.videoCodec);
-      return (
-        label: short.isEmpty ? t('Codec not supported') : t('{0} not supported', {'0': short}),
-        color: c.warning,
-      );
+      return (label: short.isEmpty ? t('Codec not supported') : t('{0} not supported', {'0': short}), color: c.warning);
     }
     final degraded = (d.packetLossPct ?? 0) > 0.5 || (d.rttMs ?? 0) > 100 || (d.droppedFrames ?? 0) > 0;
     return degraded ? (label: t('Degraded'), color: c.warning) : (label: t('Healthy'), color: c.success);
@@ -237,8 +230,7 @@ class _LiveAnalyticsViewState extends State<LiveAnalyticsView> {
         _ingress(t('Backup Ingress'), s.backup, backup: true),
         const SizedBox(height: 4),
         Strong(t('Destination Health'), size: 15),
-        if (s.destinations.isEmpty)
-          Panel(child: Muted(t('No destinations configured'), align: TextAlign.center)),
+        if (s.destinations.isEmpty) Panel(child: Muted(t('No destinations configured'), align: TextAlign.center)),
         for (final d in s.destinations) _destination(d),
         const SizedBox(height: 4),
         Strong(t('Viewer Health'), size: 15),

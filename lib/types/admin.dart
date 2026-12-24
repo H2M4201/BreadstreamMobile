@@ -228,12 +228,12 @@ class DataPlaneSession {
       bytesReceived = j.integer('bytes_received'),
       resolution = j.str('resolution'),
       fps = j.dbl('fps'),
-      destinationStates = j.list('destinations', (d) => d.str('state'));
+      destinations = j.list('destinations', (d) => (state: d.str('state'), egressKbps: d.dbl('egress_kbps')));
 
   final String sessionId, streamKey, resolution;
   final double bitrateKbps, fps;
   final int bytesReceived;
-  final List<String> destinationStates;
+  final List<({String state, double egressKbps})> destinations;
 }
 
 class DataPlaneAnalysis {
@@ -326,4 +326,18 @@ class AdminSetting {
   final String key, updatedAt;
   final Object? value;
   final bool isSecret, hasValue;
+}
+
+/// One entry of GET /api/admin/audit-log.
+class AuditEntry {
+  AuditEntry.fromJson(Json j)
+    : id = j.str('id'),
+      actorSubject = j.str('actor_subject'),
+      actorEmail = j.str('actor_email'),
+      action = j.str('action'),
+      targetType = j.str('target_type'),
+      targetId = j.str('target_id'),
+      createdAt = j.str('created_at');
+
+  final String id, actorSubject, actorEmail, action, targetType, targetId, createdAt;
 }

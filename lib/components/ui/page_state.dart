@@ -31,8 +31,7 @@ class EmptyState extends StatelessWidget {
               ),
             Strong(title, size: 16, align: TextAlign.center),
             if (body != null) Muted(body!, align: TextAlign.center),
-            if (actionLabel != null && onAction != null)
-              FilledButton(onPressed: onAction, child: Text(actionLabel!)),
+            if (actionLabel != null && onAction != null) FilledButton(onPressed: onAction, child: Text(actionLabel!)),
           ],
         ),
       ),

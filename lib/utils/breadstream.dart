@@ -96,12 +96,11 @@ class BreadstreamService {
     bool? autoRecordEnabled,
   }) async => Project.fromJson(
     await api.put('/projects/$id', {
-          'name': ?name,
-          'description': ?description,
-          'isActive': ?isActive,
-          'autoRecordEnabled': ?autoRecordEnabled,
-        })
-        as Json,
+      'name': ?name,
+      'description': ?description,
+      'isActive': ?isActive,
+      'autoRecordEnabled': ?autoRecordEnabled,
+    }) as Json,
   );
 
   Future<RotatedKey> rotateStreamKey(String id) async {
@@ -114,9 +113,8 @@ class BreadstreamService {
     return raw == null ? null : ActiveSession.fromJson(raw as Json);
   }
 
-  Future<ActiveRecording?> startProjectRecording(String projectId) async => _recording(
-    await api.post('/projects/$projectId/recording/start', <String, Object?>{}),
-  );
+  Future<ActiveRecording?> startProjectRecording(String projectId) async =>
+      _recording(await api.post('/projects/$projectId/recording/start', <String, Object?>{}));
 
   Future<ActiveRecording?> stopProjectRecording(String projectId) async =>
       _recording(await api.post('/projects/$projectId/recording/stop', <String, Object?>{}));
@@ -216,12 +214,10 @@ class BreadstreamService {
   Future<List<PullKey>> listPullKeys(String projectId) async =>
       listOf(await api.get('/projects/$projectId/pull-keys'), PullKey.fromJson);
 
-  Future<void> createPullKey(String projectId, String label, String protocol, [int? maxConcurrentViewers]) =>
-      api.post('/projects/$projectId/pull-keys', {
-        'label': label,
-        'protocol': protocol,
-        'maxConcurrentViewers': maxConcurrentViewers,
-      });
+  Future<void> createPullKey(String projectId, String label, String protocol, [int? maxConcurrentViewers]) => api.post(
+    '/projects/$projectId/pull-keys',
+    {'label': label, 'protocol': protocol, 'maxConcurrentViewers': maxConcurrentViewers},
+  );
 
   Future<void> deletePullKey(String projectId, String keyId) => api.delete('/projects/$projectId/pull-keys/$keyId');
 
@@ -284,11 +280,10 @@ class BreadstreamService {
     String? fallbackAssetId,
   }) async => DisconnectProtection.fromJson(
     await api.put('/projects/$projectId/disconnect-protection', {
-          'mode': mode,
-          'holdSeconds': holdSeconds,
-          'fallbackAssetId': ?fallbackAssetId,
-        })
-        as Json,
+      'mode': mode,
+      'holdSeconds': holdSeconds,
+      'fallbackAssetId': ?fallbackAssetId,
+    }) as Json,
   );
 
   // Stream delay
@@ -443,8 +438,13 @@ class BreadstreamService {
       api.post('/projects/$projectId/transfer', {'newOwnerId': newOwnerId});
 
   // Admin: users
-  Future<({List<AdminUser> users, int total})> adminListUsers({int? limit, String? email, String? plan}) async {
-    final qs = _query({'limit': limit, 'email': _blank(email), 'plan': _blank(plan)});
+  Future<({List<AdminUser> users, int total})> adminListUsers({
+    int? limit,
+    String? email,
+    String? plan,
+    bool? isActive,
+  }) async {
+    final qs = _query({'limit': limit, 'email': _blank(email), 'plan': _blank(plan), 'is_active': isActive});
     final j = await api.get('/admin/users$qs') as Json;
     return (users: j.list('users', AdminUser.fromJson), total: j.integer('total'));
   }
@@ -460,8 +460,12 @@ class BreadstreamService {
   Future<void> adminGrantUserQuota(String id, {required num gb, required String reason}) =>
       api.post('/admin/users/$id/quota-grants', {'gb': gb, 'reason': reason});
 
-  Future<void> adminGrantStreamPass(String id, {required String tier, required String length, required String reason}) =>
-      api.post('/admin/users/$id/passes', {'tier': tier, 'length': length, 'reason': reason});
+  Future<void> adminGrantStreamPass(
+    String id, {
+    required String tier,
+    required String length,
+    required String reason,
+  }) => api.post('/admin/users/$id/passes', {'tier': tier, 'length': length, 'reason': reason});
 
   Future<void> adminRevokeStreamPass(String id, String passId, String reason) =>
       api.post('/admin/users/$id/passes/$passId/revoke', {'reason': reason});
@@ -539,6 +543,9 @@ class BreadstreamService {
 
   Future<MetricsSnapshot> adminGetMetrics() async => MetricsSnapshot.fromJson(await api.get('/admin/metrics') as Json);
 
+  Future<List<AuditEntry>> adminListAuditLog({int? limit}) async =>
+      listOf((await api.get('/admin/audit-log${_query({'limit': limit})}') as Json)['entries'], AuditEntry.fromJson);
+
   // Admin: storage
   Future<({List<AdminVod> vods, int total})> adminListVods({
     int? limit,
@@ -560,8 +567,9 @@ class BreadstreamService {
     int? offset,
     String? status,
   }) async {
-    final j = await api.get('/admin/recordings${_query({'limit': limit, 'offset': offset, 'status': _blank(status)})}')
-        as Json;
+    final j = await api.get(
+      '/admin/recordings${_query({'limit': limit, 'offset': offset, 'status': _blank(status)})}',
+    ) as Json;
     return (recordings: j.list('recordings', AdminRecording.fromJson), total: j.integer('total'));
   }
 

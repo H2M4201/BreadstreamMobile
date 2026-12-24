@@ -215,18 +215,9 @@ class _DestinationFormState extends State<DestinationForm> {
                   ),
               ],
             ),
-          Field(
-            controller: _name,
-            label: t('Name (optional)'),
-            hint: _isLink ? project?.name : _def.name,
-          ),
+          Field(controller: _name, label: t('Name (optional)'), hint: _isLink ? project?.name : _def.name),
           if (!_isLink)
-            ServiceForm(
-              key: ValueKey(_def.id),
-              def: _def,
-              settings: _settings,
-              onChanged: () => setState(() {}),
-            ),
+            ServiceForm(key: ValueKey(_def.id), def: _def, settings: _settings, onChanged: () => setState(() {})),
           if (_error != null) InlineAlert(_error!, color: c.danger),
         ],
       ),

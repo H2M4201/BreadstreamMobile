@@ -42,10 +42,7 @@ String shortCodec(String? videoCodec) => (videoCodec ?? '').split('/').last.trim
       // The data plane gated this destination because it doesn't accept the
       // stream's codec. Name the ingress video codec when we know it.
       final short = shortCodec(videoCodec);
-      return (
-        label: short.isEmpty ? t('Codec not supported') : t('{0} not supported', {'0': short}),
-        color: c.warning,
-      );
+      return (label: short.isEmpty ? t('Codec not supported') : t('{0} not supported', {'0': short}), color: c.warning);
     default:
       return (label: t('Offline'), color: c.textDim);
   }
@@ -97,8 +94,7 @@ class ChannelsPanel extends StatelessWidget {
                   ],
                 ],
               ),
-              if (destinations.isEmpty)
-                Muted(t('No destinations'), italic: true, align: TextAlign.center),
+              if (destinations.isEmpty) Muted(t('No destinations'), italic: true, align: TextAlign.center),
               for (final d in destinations) _destination(context, d, live[d.id]),
               OutlinedButton.icon(
                 onPressed: onAdd,
@@ -122,10 +118,7 @@ class ChannelsPanel extends StatelessWidget {
                     children: [
                       Dot(c.success, size: 6),
                       Expanded(child: Strong(r.sourceIp.isEmpty ? 'N/A' : r.sourceIp, size: 13, maxLines: 1)),
-                      Muted(
-                        '${r.protocol}${r.egressKbps > 0 ? ' / ${r.egressKbps.round()} Kbps' : ''}',
-                        size: 11,
-                      ),
+                      Muted('${r.protocol}${r.egressKbps > 0 ? ' / ${r.egressKbps.round()} Kbps' : ''}', size: 11),
                     ],
                   ),
               ],

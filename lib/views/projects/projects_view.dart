@@ -15,8 +15,7 @@ import '../../types/project.dart';
 import '../../utils/format.dart';
 import 'create_project_dialog.dart';
 
-String destinationCountLabel(int n) =>
-    n == 1 ? t('1 destination') : t('{0} destinations', {'0': n});
+String destinationCountLabel(int n) => n == 1 ? t('1 destination') : t('{0} destinations', {'0': n});
 
 class ProjectsView extends StatefulWidget {
   const ProjectsView({super.key});

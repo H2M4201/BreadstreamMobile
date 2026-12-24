@@ -1,0 +1,95 @@
+# Strings that exist only in the mobile app. The rest come from messages.po,
+# copied from the web app.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+
+msgid "Editor"
+msgstr "Biên tập viên"
+
+msgid "Viewer"
+msgstr "Người xem"
+
+msgid "Select server"
+msgstr "Chọn máy chủ"
+
+msgid "Open an invite link"
+msgstr "Mở liên kết mời"
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Previous page"
+msgstr "Trang trước"
+
+msgid "Next page"
+msgstr "Trang sau"
+
+msgid "Suspended"
+msgstr "Đã khóa"
+
+msgid "All"
+msgstr "Tất cả"
+
+msgid "{n} active"
+msgstr "{n} đang hoạt động"
+
+msgid "{n} offline"
+msgstr "{n} ngoại tuyến"
+
+msgid "{n} processing"
+msgstr "{n} đang xử lý"
+
+msgid "1 destination"
+msgstr "1 đích đến"
+
+msgid "{0} destinations"
+msgstr "{0} đích đến"
+
+msgid "Pay with {name}"
+msgstr "Thanh toán bằng {name}"
+
+msgid "Sign in with Kinde"
+msgstr "Đăng nhập với Kinde"
+
+msgid "Upload video"
+msgstr "Tải video lên"
+
+msgid "{0} not supported"
+msgstr "{0} không được hỗ trợ"
+
+msgid "Reconnecting"
+msgstr "Đang kết nối lại"
+
+msgid "Connecting"
+msgstr "Đang kết nối"
+
+msgid "Encoder"
+msgstr "Bộ mã hóa"
+
+msgid "VOD playout"
+msgstr "Phát VOD"
+
+msgid "Too many people are previewing this stream right now. Try again in a moment."
+msgstr "Hiện có quá nhiều người xem trước luồng này. Vui lòng thử lại sau giây lát."
+
+msgid "Preview session could not be renewed."
+msgstr "Không thể gia hạn phiên xem trước."
+
+msgid "Playback error"
+msgstr "Lỗi phát"
+
+msgid "Loading stream..."
+msgstr "Đang tải luồng..."
+
+msgid "Unmute"
+msgstr "Bật tiếng"
+
+msgid "Mute"
+msgstr "Tắt tiếng"
+
+msgid "Light mode"
+msgstr "Chế độ sáng"
+
+msgid "Dark mode"
+msgstr "Chế độ tối"

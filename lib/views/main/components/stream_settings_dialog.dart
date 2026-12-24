@@ -62,11 +62,7 @@ class _StreamSettingsDialogState extends State<StreamSettingsDialog> {
                 videoCodec: widget.live.session?.videoCodec,
               ),
             ),
-            _Tab.members => ProjectMembersPanel(
-              projectId: p.id,
-              projectName: p.name,
-              userRole: p.role ?? 'viewer',
-            ),
+            _Tab.members => ProjectMembersPanel(projectId: p.id, projectName: p.name, userRole: p.role ?? 'viewer'),
           },
         ],
       ),

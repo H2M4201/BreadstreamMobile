@@ -62,11 +62,7 @@ class _PublicAppState extends State<PublicApp> {
               const BrandLogo(size: 72),
               Strong('BreadStream', size: 22),
               if (_failed) Muted(t('Failed to start sign-in. Please retry.'), align: TextAlign.center),
-              BusyButton(
-                label: _failed ? t('Retry') : t('Sign in with Kinde'),
-                busy: _busy,
-                onPressed: _signIn,
-              ),
+              BusyButton(label: _failed ? t('Retry') : t('Sign in with Kinde'), busy: _busy, onPressed: _signIn),
             ],
           ),
         ),

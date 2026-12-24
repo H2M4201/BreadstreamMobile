@@ -80,9 +80,8 @@ class _AddMemberDialogState extends State<AddMemberDialog> {
     }
   }
 
-  String get _failed => _byEmail
-      ? t('Failed to send invitation.')
-      : t('Failed to add member. They may already be in this project.');
+  String get _failed =>
+      _byEmail ? t('Failed to send invitation.') : t('Failed to add member. They may already be in this project.');
 
   @override
   Widget build(BuildContext context) => AppDialog(

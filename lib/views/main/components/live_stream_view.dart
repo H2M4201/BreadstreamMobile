@@ -67,10 +67,7 @@ class _LiveStreamViewState extends State<LiveStreamView> {
       gap: 12,
       children: [
         if (s.emergencyDegraded)
-          InlineAlert(
-            t('Emergency video unavailable. Replaying the last captured frames.'),
-            color: context.c.warning,
-          ),
+          InlineAlert(t('Emergency video unavailable. Replaying the last captured frames.'), color: context.c.warning),
         if (delayOn)
           Segments(
             expand: true,

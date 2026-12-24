@@ -4,12 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../theme/palette.dart';
 
-typedef HlsFields = ({
-  int? hlsSegmentSeconds,
-  int? hlsPlaylistSize,
-  String? hlsSegmentName,
-  String? hlsPlaylistName,
-});
+typedef HlsFields = ({int? hlsSegmentSeconds, int? hlsPlaylistSize, String? hlsSegmentName, String? hlsPlaylistName});
 
 /// Form values of a destination, kept as typed.
 class ServiceSettings {

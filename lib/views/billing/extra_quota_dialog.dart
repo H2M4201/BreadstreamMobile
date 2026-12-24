@@ -65,12 +65,7 @@ class _ExtraQuotaDialogState extends State<ExtraQuotaDialog> {
       title: _paying ? t('Complete Payment') : t('Buy Extra Quota'),
       actions: _paying || quota == null
           ? const []
-          : [
-              FilledButton(
-                onPressed: valid ? () => setState(() => _paying = true) : null,
-                child: Text(t('Continue')),
-              ),
-            ],
+          : [FilledButton(onPressed: valid ? () => setState(() => _paying = true) : null, child: Text(t('Continue')))],
       child: _paying
           ? PaymentStep(
               create: (api) => api.createQuotaPayment(amount, entry!.provider),

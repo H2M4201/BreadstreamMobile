@@ -99,12 +99,10 @@ class SseConnection {
     }
     onOpen();
     final ended = _ended = Completer<void>();
-    _sub = parseSse(res.stream, onRetry: (d) => retryDelay = d).listen(
-      onEvent,
-      onError: (_) => _finish(ended),
-      onDone: () => _finish(ended),
-      cancelOnError: true,
-    );
+    _sub = parseSse(
+      res.stream,
+      onRetry: (d) => retryDelay = d,
+    ).listen(onEvent, onError: (_) => _finish(ended), onDone: () => _finish(ended), cancelOnError: true);
     await ended.future;
     return true;
   }

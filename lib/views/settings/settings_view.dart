@@ -27,7 +27,10 @@ class SettingsView extends StatelessWidget {
     final user = auth.profile;
     Widget heading(IconData icon, String text) => Row(
       spacing: 10,
-      children: [Icon(icon, color: c.textMuted), Strong(text, size: 15)],
+      children: [
+        Icon(icon, color: c.textMuted),
+        Strong(text, size: 15),
+      ],
     );
     return PageBody(
       title: t('Settings'),

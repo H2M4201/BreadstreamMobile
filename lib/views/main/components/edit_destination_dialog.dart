@@ -128,11 +128,7 @@ class _EditDestinationDialogState extends State<EditDestinationDialog> {
               onChanged: (v) => edit(() => _s.url = v),
             ),
             if (_isSrt) ...[
-              Field(
-                label: t('Stream ID (optional)'),
-                initial: _s.srtStreamId,
-                onChanged: (v) => _s.srtStreamId = v,
-              ),
+              Field(label: t('Stream ID (optional)'), initial: _s.srtStreamId, onChanged: (v) => _s.srtStreamId = v),
               Field(
                 label: t('Passphrase (leave blank to keep unchanged)'),
                 secret: true,
