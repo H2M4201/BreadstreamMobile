@@ -85,6 +85,7 @@ class BandwidthChart extends StatelessWidget {
                     showTitles: true,
                     reservedSize: 24,
                     interval: max(1, (buckets.length / 5).ceil()).toDouble(),
+                    maxIncluded: false,
                     getTitlesWidget: (v, meta) => SideTitleWidget(
                       meta: meta,
                       fitInside: SideTitleFitInsideData.fromTitleMeta(meta),
