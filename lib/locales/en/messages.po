@@ -1,0 +1,4184 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-04-14 03:49+0700\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: en\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#. js-lingui-explicit-id
+#: src/views/Mobile/admin/pages/MPageUsers.tsx:262
+msgid "Search name or email..."
+msgstr "Search name or email..."
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/EditDestinationDialog.tsx:153
+msgid "Name"
+msgstr "Name"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/EditDestinationDialog.tsx:166
+msgid "SRT URL"
+msgstr "SRT URL"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/EditDestinationDialog.tsx:166
+msgid "RTMP/SRT URL"
+msgstr "RTMP/SRT URL"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/EditDestinationDialog.tsx:172
+msgid "URL is fixed for this service and cannot be edited"
+msgstr "URL is fixed for this service and cannot be edited"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/EditDestinationDialog.tsx:180
+msgid "Stream ID (optional)"
+msgstr "Stream ID (optional)"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/EditDestinationDialog.tsx:188
+msgid "Passphrase (leave blank to keep unchanged)"
+msgstr "Passphrase (leave blank to keep unchanged)"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/EditDestinationDialog.tsx:211
+msgid "Latency (ms)"
+msgstr "Latency (ms)"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/EditDestinationDialog.tsx:216
+msgid "SRT buffer for recovering lost packets. Default 200ms; raise for lossy/remote networks."
+msgstr "SRT buffer for recovering lost packets. Default 200ms; raise for lossy/remote networks."
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/EditDestinationDialog.tsx:236
+msgid "Stream Key"
+msgstr "Stream Key"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:100
+msgid "Packet loss"
+msgstr "Packet loss"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:108
+msgid "RTT"
+msgstr "RTT"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:116
+msgid "Dropped"
+msgstr "Dropped"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:153
+msgid "Disconnected"
+msgstr "Disconnected"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:156
+msgid "Streaming"
+msgstr "Streaming"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:158
+msgid "Connected"
+msgstr "Connected"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:186
+msgid "Codec not supported"
+msgstr "Codec not supported"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:196
+msgid "Degraded"
+msgstr "Degraded"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:198
+msgid "Healthy"
+msgstr "Healthy"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:221
+#: src/views/Main/components/LiveAnalyticsView.tsx:276
+msgid "Protocol"
+msgstr "Protocol"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:225
+#: src/views/Main/components/LiveAnalyticsView.tsx:280
+msgid "Edge node"
+msgstr "Edge node"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:229
+#: src/views/Main/components/LiveAnalyticsView.tsx:284
+#: src/views/Main/components/LiveStreamView.tsx:256
+msgid "Bitrate"
+msgstr "Bitrate"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:232
+#: src/views/Main/components/LiveAnalyticsView.tsx:287
+msgid "Uptime"
+msgstr "Uptime"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:235
+#: src/views/Main/components/LiveAnalyticsView.tsx:290
+msgid "Health"
+msgstr "Health"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveAnalyticsView.tsx:462
+#: src/views/Main/components/LiveAnalyticsView.tsx:501
+#: src/views/Main/components/LiveAnalyticsView.tsx:730
+#: src/views/Main/components/LiveAnalyticsView.tsx:756
+msgid "Not available for RTMP (TCP)"
+msgstr "Not available for RTMP (TCP)"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveStreamView.tsx:248
+msgid "Duration"
+msgstr "Duration"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveStreamView.tsx:266
+msgid "Video"
+msgstr "Video"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveStreamView.tsx:274
+msgid "Audio"
+msgstr "Audio"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/LiveStreamView.tsx:282
+msgid "Viewers"
+msgstr "Viewers"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/SchedulePlayoutDialog.tsx:149
+msgid "Play once"
+msgstr "Play once"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/SchedulePlayoutDialog.tsx:155
+msgid "Loop for duration"
+msgstr "Loop for duration"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/SchedulePlayoutDialog.tsx:161
+msgid "Loop forever"
+msgstr "Loop forever"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/SourcePanel.tsx:131
+msgid "Live Source"
+msgstr "Live Source"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/SourcePanel.tsx:131
+msgid "VOD"
+msgstr "VOD"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/SourcePanel.tsx:136
+msgid "Primary"
+msgstr "Primary"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/SourcePanel.tsx:137
+msgid "Backup"
+msgstr "Backup"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/TopBar.tsx:138
+#~ msgid "Preview"
+#~ msgstr "Preview"
+
+#. js-lingui-explicit-id
+#: src/views/Main/components/TopBar.tsx:139
+#~ msgid "Analytics"
+#~ msgstr "Analytics"
+
+#. placeholder {0}: PLAN_NAMES[billing.passReturnPlan] || billing.passReturnPlan
+#: src/views/Billing/index.tsx:129
+#~ msgid "· then {0}"
+#~ msgstr "· then {0}"
+
+#. placeholder {0}: vod.name
+#: src/views/Storage/index.tsx:92
+msgid "\"{0}\" is used by a scheduled or running playout and can't be deleted."
+msgstr "\"{0}\" is used by a scheduled or running playout and can't be deleted."
+
+#. placeholder {0}: file.name
+#: src/views/Storage/index.tsx:65
+msgid "\"{0}\" uploaded"
+msgstr "\"{0}\" uploaded"
+
+#. placeholder {0}: p.destinationCount
+#: src/views/Projects/index.tsx:179
+msgid "{0, plural, one {1 destination} other {# destinations}}"
+msgstr "{0, plural, one {1 destination} other {# destinations}}"
+
+#. placeholder {0}: p.dvr
+#. placeholder {0}: p.quota
+#: src/views/Billing/PlanUpgradeModal.tsx:133
+#: src/views/Billing/PlanUpgradeModal.tsx:135
+#~ msgid "{0} / month"
+#~ msgstr "{0} / month"
+
+#. placeholder {0}: p.concurrent
+#. placeholder {1}: p.concurrent > 1 ? 's' : ''
+#: src/views/Billing/PlanUpgradeModal.tsx:132
+#~ msgid "{0} concurrent input{1}"
+#~ msgstr "{0} concurrent input{1}"
+
+#. placeholder {0}: plan.retention_days
+#: src/views/Storage/index.tsx:372
+msgid "{0} days"
+msgstr "{0} days"
+
+#. placeholder {0}: p.dest
+#: src/views/Billing/PlanUpgradeModal.tsx:131
+#~ msgid "{0} destinations per input"
+#~ msgstr "{0} destinations per input"
+
+#. placeholder {0}: recordingDuration(seconds)
+#: src/views/Billing/PricingTable.tsx:43
+msgid "{0} each"
+msgstr "{0} each"
+
+#. placeholder {0}: formatBytes(r.freeBytes)
+#: src/views/Billing/UsageByProject.tsx:60
+msgid "{0} free (same server)"
+msgstr "{0} free (same server)"
+
+#. placeholder {0}: row.dataGB
+#: src/views/Billing/PricingTable.tsx:186
+msgid "{0} GB"
+msgstr "{0} GB"
+
+#. placeholder {0}: row.dataGB
+#: src/views/Billing/PricingTable.tsx:186
+msgid "{0} GB / month"
+msgstr "{0} GB / month"
+
+#. placeholder {0}: Math.round(seconds / 3600)
+#: src/views/Billing/PricingTable.tsx:36
+msgid "{0} h"
+msgstr "{0} h"
+
+#. placeholder {0}: Math.round(seconds / 60)
+#: src/views/Billing/PricingTable.tsx:35
+msgid "{0} min"
+msgstr "{0} min"
+
+#. placeholder {0}: formatBytes(p.used_bytes)
+#. placeholder {1}: formatBytes(p.data_bytes)
+#: src/views/Billing/PassesSection.tsx:64
+msgid "{0} of {1}"
+msgstr "{0} of {1}"
+
+#. placeholder {0}: formatMoney(entry.currency, quota.price_per_gb, i18n.locale)
+#: src/views/Billing/ExtraQuotaModal.tsx:197
+msgid "{0} per GB"
+msgstr "{0} per GB"
+
+#. placeholder {0}: row.destinations
+#: src/views/Billing/PricingTable.tsx:187
+msgid "{0} per input"
+msgstr "{0} per input"
+
+#. placeholder {0}: Math.floor(h / 24)
+#: src/views/Storage/index.tsx:182
+msgid "{0}d left"
+msgstr "{0}d left"
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:105
+msgid "{days} days left"
+msgstr "{days} days left"
+
+#: src/views/Billing/ExtraQuotaModal.tsx:201
+msgid "{discountPct}% off"
+msgstr "{discountPct}% off"
+
+#: src/views/Storage/index.tsx:181
+msgid "{h}h left"
+msgstr "{h}h left"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:176
+msgid "{m} min"
+msgstr "{m} min"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:176
+msgid "{m} min {sec} s"
+msgstr "{m} min {sec} s"
+
+#: src/views/Billing/PassesSection.tsx:61
+#: src/views/Billing/PassesSection.tsx:93
+msgid "{name} · {length} pass"
+msgstr "{name} · {length} pass"
+
+#. placeholder {0}: untilDateTime(p.ends_at)
+#. placeholder {1}: formatBytes(p.data_bytes - p.used_bytes)
+#: src/views/Billing/index.tsx:195
+#~ msgid "{name} · {length} pass · until {0} · {1} left"
+#~ msgstr "{name} · {length} pass · until {0} · {1} left"
+
+#: src/views/Admin/BreadPlay.tsx:383
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:519
+msgid "{total} users"
+msgstr "{total} users"
+
+#: src/views/Billing/PricingTable.tsx:180
+msgid "/day"
+msgstr "/day"
+
+#: src/views/Billing/PricingTable.tsx:180
+msgid "/month"
+msgstr "/month"
+
+#: src/views/Billing/PricingTable.tsx:180
+msgid "/week"
+msgstr "/week"
+
+#: src/views/Admin/Settings.tsx:139
+msgid "••••••••"
+msgstr "••••••••"
+
+#. placeholder {0}: hoursEstimate(p.quotaGB, p.dest)
+#. placeholder {1}: p.dest
+#: src/views/Billing/PlanUpgradeModal.tsx:198
+#~ msgid "≈ {0} h of 1080p to {1} platforms"
+#~ msgstr "≈ {0} h of 1080p to {1} platforms"
+
+#: src/views/Admin/AutoscalePools.tsx:240
+#: src/views/Admin/AutoscalePools.tsx:241
+#: src/views/Admin/Dataplanes.tsx:640
+#: src/views/Admin/Dataplanes.tsx:648
+msgid "0 = no limit"
+msgstr "0 = no limit"
+
+#: src/views/Analytics/index.tsx:131
+msgid "1d"
+msgstr "1d"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:44
+msgid "24 hours"
+msgstr "24 hours"
+
+#: src/views/Analytics/index.tsx:131
+msgid "30d"
+msgstr "30d"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:43
+msgid "6 hours"
+msgstr "6 hours"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:45
+msgid "7 days"
+msgstr "7 days"
+
+#: src/views/Analytics/index.tsx:131
+msgid "7d"
+msgstr "7d"
+
+#: src/views/Billing/PassesSection.tsx:39
+msgid "A pass adds data and raises your limits on top of the monthly plan."
+msgstr "A pass adds data and raises your limits on top of the monthly plan."
+
+#: src/views/Admin/Storage.tsx:214
+#: src/views/Admin/Storage.tsx:369
+msgid "A reason is required to delete another user's content."
+msgstr "A reason is required to delete another user's content."
+
+#: src/views/Admin/Dataplanes.tsx:314
+msgid "A reason is required to remove a data plane."
+msgstr "A reason is required to remove a data plane."
+
+#: src/views/Settings/DataPlanes/CreateForm.tsx:99
+#~ msgid "A short identifier for the geographic region of your data plane."
+#~ msgstr "A short identifier for the geographic region of your data plane."
+
+#: src/views/Admin/Storage.tsx:306
+msgid "Abandoned — nothing has written this recording for a while"
+msgstr "Abandoned — nothing has written this recording for a while"
+
+#: src/components/PendingInvitationsBell.tsx:270
+msgid "Accept"
+msgstr "Accept"
+
+#: src/views/Admin/index.tsx:99
+msgid "Access denied. Admin privileges required."
+msgstr "Access denied. Admin privileges required."
+
+#: src/views/Main/components/BreadPlayPanel.tsx:181
+msgid "Access mode"
+msgstr "Access mode"
+
+#: src/views/Settings/index.tsx:73
+msgid "Account"
+msgstr "Account"
+
+#: src/views/Admin/AddDataplaneModal.tsx:456
+msgid "ACME Email"
+msgstr "ACME Email"
+
+#: src/views/Admin/AddDataplaneModal.tsx:97
+msgid "ACME email is required"
+msgstr "ACME email is required"
+
+#: src/views/Admin/AddDataplaneModal.tsx:471
+msgid "ACME Provider"
+msgstr "ACME Provider"
+
+#: src/views/Admin/AddDataplaneModal.tsx:101
+msgid "ACME provider is required"
+msgstr "ACME provider is required"
+
+#: src/views/Admin/Payments.tsx:129
+#: src/views/Admin/Regions.tsx:137
+#: src/views/Admin/Storage.tsx:263
+#: src/views/Admin/Storage.tsx:418
+#: src/views/Projects/index.tsx:211
+msgid "Actions"
+msgstr "Actions"
+
+#. placeholder {0}: p.name
+#: src/views/Projects/index.tsx:183
+#: src/views/Projects/index.tsx:326
+msgid "Actions for {0}"
+msgstr "Actions for {0}"
+
+#: src/views/Admin/Regions.tsx:158
+#: src/views/Admin/Regions.tsx:263
+msgid "Active"
+msgstr "Active"
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:199
+msgid "Active links"
+msgstr "Active links"
+
+#: src/views/Admin/BreadPlay.tsx:395
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:586
+msgid "Active pass"
+msgstr "Active pass"
+
+#: src/views/Admin/Dataplanes.tsx:160
+msgid "Active Sessions"
+msgstr "Active Sessions"
+
+#: src/views/Admin/Dataplanes.tsx:98
+#: src/views/Admin/Overview.tsx:104
+msgid "Active Streams"
+msgstr "Active Streams"
+
+#: src/views/Destinations/DestinationForm.tsx:341
+#: src/views/Main/components/AddMemberModal.tsx:256
+#: src/views/Main/components/BreadPlayPanel.tsx:206
+msgid "Add"
+msgstr "Add"
+
+#: src/views/Admin/AutoscalePools.tsx:192
+msgid "Add a region under Regions first, then create its pool here."
+msgstr "Add a region under Regions first, then create its pool here."
+
+#: src/views/Admin/AddDataplaneModal.tsx:285
+#: src/views/Admin/Dataplanes.tsx:416
+msgid "Add Data Plane"
+msgstr "Add Data Plane"
+
+#: src/views/Main/components/ChannelsPanel.tsx:224
+#: src/views/Main/components/ChannelsPanel.tsx:374
+msgid "Add destination"
+msgstr "Add destination"
+
+#: src/views/Destinations/DestinationForm.tsx:185
+#: src/views/Main/components/EditDestinationDialog.tsx:148
+msgid "Add Destination"
+msgstr "Add Destination"
+
+#: src/views/Main/components/ProjectMembersPanel.tsx:170
+msgid "Add member"
+msgstr "Add member"
+
+#: src/views/Main/components/AddMemberModal.tsx:143
+msgid "Add Member"
+msgstr "Add Member"
+
+#: src/views/Admin/AutoscalePools.tsx:126
+msgid "Add Pool"
+msgstr "Add Pool"
+
+#: src/views/Admin/Regions.tsx:124
+#: src/views/Admin/Regions.tsx:200
+msgid "Add Region"
+msgstr "Add Region"
+
+#: src/views/Billing/index.tsx:231
+msgid "Adjust plan"
+msgstr "Adjust plan"
+
+#: src/components/Layout.tsx:31
+#: src/components/Sidebar.tsx:35
+#: src/misc/BottomNav.tsx:30
+msgid "Admin"
+msgstr "Admin"
+
+#: src/views/Admin/index.tsx:110
+msgid "Admin Dashboard"
+msgstr "Admin Dashboard"
+
+#: src/views/Admin/AddDataplaneModal.tsx:458
+msgid "admin@example.com"
+msgstr "admin@example.com"
+
+#: src/views/Destinations/DestinationForm.tsx:126
+#~ msgid "ALL"
+#~ msgstr "ALL"
+
+#: src/views/Admin/BreadPlay.tsx:378
+msgid "All Plans"
+msgstr "All Plans"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:202
+msgid "Allowed domain"
+msgstr "Allowed domain"
+
+#: src/views/InviteClaim/index.tsx:99
+msgid "Already a Member"
+msgstr "Already a Member"
+
+#: src/views/Admin/Payments.tsx:127
+#: src/views/Billing/index.tsx:480
+msgid "Amount"
+msgstr "Amount"
+
+#: src/views/Billing/index.tsx:386
+#~ msgid "Amount (GB)"
+#~ msgstr "Amount (GB)"
+
+#: src/views/Billing/UsdtPaymentStep.tsx:93
+msgid "Amount (USDT)"
+msgstr "Amount (USDT)"
+
+#: src/views/Admin/Users.tsx:302
+msgid "Amount in GB"
+msgstr "Amount in GB"
+
+#: src/views/Settings/DataPlanes/CreateForm.tsx:61
+#~ msgid "An unexpected error occurred."
+#~ msgstr "An unexpected error occurred."
+
+#: src/components/Layout.tsx:26
+#: src/components/Sidebar.tsx:32
+#: src/misc/BottomNav.tsx:26
+#: src/views/Analytics/index.tsx:118
+msgid "Analytics"
+msgstr "Analytics"
+
+#: src/views/Billing/PlanUpgradeModal.tsx:120
+#~ msgid "Annual"
+#~ msgstr "Annual"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:396
+msgid "Applies to the next stream. A stream that is already live keeps its current delay."
+msgstr "Applies to the next stream. A stream that is already live keeps its current delay."
+
+#: src/views/Main/components/LeaveProjectDialog.tsx:59
+msgid "Are you sure you want to leave \"{projectName}\"?"
+msgstr "Are you sure you want to leave \"{projectName}\"?"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:170
+msgid "Audience access"
+msgstr "Audience access"
+
+#: src/views/Admin/Settings.tsx:45
+msgid "Authentication"
+msgstr "Authentication"
+
+#: src/views/Admin/Dataplanes.tsx:465
+msgid "Auto"
+msgstr "Auto"
+
+#: src/views/Main/components/SourcePanel.tsx:238
+#~ msgid "Auto (any online server)"
+#~ msgstr "Auto (any online server)"
+
+#: src/views/Storage/index.tsx:373
+msgid "Auto-deleted after expiry"
+msgstr "Auto-deleted after expiry"
+
+#: src/views/Main/components/TopBar.tsx:131
+msgid "Auto-record"
+msgstr "Auto-record"
+
+#: src/views/Main/index.tsx:390
+msgid "Auto-record disabled"
+msgstr "Auto-record disabled"
+
+#: src/views/Main/index.tsx:390
+msgid "Auto-record enabled"
+msgstr "Auto-record enabled"
+
+#: src/views/Billing/index.tsx:367
+#~ msgid "Auto-reload"
+#~ msgstr "Auto-reload"
+
+#: src/views/Billing/index.tsx:370
+#~ msgid "Automatically purchase extra quota when bandwidth runs low"
+#~ msgstr "Automatically purchase extra quota when bandwidth runs low"
+
+#: src/views/Admin/AutoscalePools.tsx:141
+#: src/views/Admin/index.tsx:76
+msgid "Autoscale"
+msgstr "Autoscale"
+
+#: src/views/Admin/AutoscalePools.tsx:205
+msgid "Autoscale Pool"
+msgstr "Autoscale Pool"
+
+#: src/views/Admin/AutoscalePools.tsx:115
+msgid "Autoscale Pools"
+msgstr "Autoscale Pools"
+
+#: src/views/Admin/AutoscalePools.tsx:245
+msgid "Autoscaling enabled"
+msgstr "Autoscaling enabled"
+
+#: src/views/Billing/index.tsx:374
+#: src/views/Billing/index.tsx:391
+#: src/views/Billing/index.tsx:409
+msgid "available"
+msgstr "available"
+
+#: src/views/Analytics/index.tsx:235
+msgid "Avg Bitrate"
+msgstr "Avg Bitrate"
+
+#: src/views/Storage/index.tsx:146
+msgid "B"
+msgstr "B"
+
+#: src/views/Billing/PaymentMethodStep.tsx:121
+msgid "Back"
+msgstr "Back"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:202
+msgid "Backup"
+msgstr "Backup"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:390
+#: src/views/Main/components/StreamSettingsModal.tsx:860
+#~ msgid "Backup ingest"
+#~ msgstr "Backup ingest"
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:270
+msgid "Backup Ingress"
+msgstr "Backup Ingress"
+
+#: src/views/Main/index.tsx:134
+msgid "Bandwidth quota at {pct}%"
+msgstr "Bandwidth quota at {pct}%"
+
+#: src/views/Analytics/index.tsx:176
+msgid "Bandwidth Usage"
+msgstr "Bandwidth Usage"
+
+#: src/views/Billing/CurrencySwitch.tsx:14
+msgid "Bank transfer"
+msgstr "Bank transfer"
+
+#: src/views/Billing/PaymentMethodStep.tsx:19
+#~ msgid "Bank transfer (SePay)"
+#~ msgstr "Bank transfer (SePay)"
+
+#: src/views/Billing/PlanUpgradeModal.tsx:170
+#~ msgid "billed annually"
+#~ msgstr "billed annually"
+
+#: src/components/Layout.tsx:28
+#: src/components/Sidebar.tsx:42
+#: src/misc/BottomNav.tsx:27
+#: src/views/Billing/index.tsx:197
+msgid "Billing"
+msgstr "Billing"
+
+#: src/views/Admin/Dataplanes.tsx:169
+msgid "Bitrate"
+msgstr "Bitrate"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:108
+msgid "Blank uses index.m3u8."
+msgstr "Blank uses index.m3u8."
+
+#: src/views/Projects/CreateProjectModal.tsx:101
+#~ msgid "BreadPlay"
+#~ msgstr "BreadPlay"
+
+#: src/views/Admin/BreadPlay.tsx:168
+msgid "BreadPlay account"
+msgstr "BreadPlay account"
+
+#: src/views/Projects/index.tsx:126
+#~ msgid "BreadPlay channels →"
+#~ msgstr "BreadPlay channels →"
+
+#: src/views/Admin/BreadPlay.tsx:371
+#: src/views/Admin/BreadPlay.tsx:374
+msgid "BreadPlay plan"
+msgstr "BreadPlay plan"
+
+#: src/views/Admin/BreadPlay.tsx:141
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:176
+msgid "BreadPlay plan updated."
+msgstr "BreadPlay plan updated."
+
+#: src/views/Projects/CreateProjectModal.tsx:100
+#~ msgid "BreadStream"
+#~ msgstr "BreadStream"
+
+#: src/views/Billing/pricing.ts:54
+msgid "Buy"
+msgstr "Buy"
+
+#: src/views/Billing/ExtraQuotaModal.tsx:118
+msgid "Buy Extra Quota"
+msgstr "Buy Extra Quota"
+
+#: src/views/Billing/index.tsx:443
+msgid "Buy more"
+msgstr "Buy more"
+
+#: src/views/Main/components/AddMemberModal.tsx:153
+msgid "By email"
+msgstr "By email"
+
+#: src/views/Main/components/AddMemberModal.tsx:131
+#~ msgid "By user ID"
+#~ msgstr "By user ID"
+
+#: src/views/Main/components/AddMemberModal.tsx:157
+msgid "By username"
+msgstr "By username"
+
+#: src/views/Storage/index.tsx:455
+#: src/views/Storage/index.tsx:521
+msgid "Can't delete while the recording is still in progress"
+msgstr "Can't delete while the recording is still in progress"
+
+#: src/components/ui/ConfirmDialog.tsx:119
+#: src/views/Admin/AddDataplaneModal.tsx:489
+#: src/views/Admin/AutoscalePools.tsx:252
+#: src/views/Admin/Dataplanes.tsx:620
+#: src/views/Admin/Dataplanes.tsx:657
+#: src/views/Admin/Regions.tsx:226
+#: src/views/Admin/Regions.tsx:267
+#: src/views/Destinations/DestinationForm.tsx:339
+#: src/views/InviteClaim/index.tsx:165
+#: src/views/Main/components/AddMemberModal.tsx:244
+#: src/views/Main/components/EditDestinationDialog.tsx:293
+#: src/views/Main/components/LeaveProjectDialog.tsx:68
+#: src/views/Main/components/SchedulePlayoutDialog.tsx:210
+#: src/views/Main/components/TransferOwnershipModal.tsx:119
+#: src/views/Projects/CreateProjectModal.tsx:111
+msgid "Cancel"
+msgstr "Cancel"
+
+#: src/views/Main/components/ProjectMembersPanel.tsx:303
+msgid "Cancel invite"
+msgstr "Cancel invite"
+
+#: src/views/Billing/index.tsx:109
+#: src/views/Billing/index.tsx:523
+msgid "Cancel plan"
+msgstr "Cancel plan"
+
+#: src/views/Billing/index.tsx:106
+msgid "Cancel plan?"
+msgstr "Cancel plan?"
+
+#: src/views/Admin/Users.tsx:231
+msgid "Cannot demote the last super-admin."
+msgstr "Cannot demote the last super-admin."
+
+#: src/views/Admin/AutoscalePools.tsx:137
+#: src/views/Admin/Dataplanes.tsx:108
+msgid "Capacity"
+msgstr "Capacity"
+
+#: src/views/Admin/AddDataplaneModal.tsx:351
+msgid "Capacity (max streams)"
+msgstr "Capacity (max streams)"
+
+#: src/views/Admin/AutoscalePools.tsx:239
+msgid "Capacity (streams)"
+msgstr "Capacity (streams)"
+
+#: src/views/Admin/Dataplanes.tsx:139
+msgid "Capacity Usage"
+msgstr "Capacity Usage"
+
+#: src/components/Sidebar.tsx:223
+msgid "Change password"
+msgstr "Change password"
+
+#: src/views/Admin/BreadPlay.tsx:215
+#: src/views/Admin/Users.tsx:281
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:248
+msgid "Change Plan"
+msgstr "Change Plan"
+
+#: src/views/Admin/BreadPlay.tsx:193
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:231
+msgid "Channels"
+msgstr "Channels"
+
+#: src/components/Sidebar.tsx:226
+msgid "Choose \"Forgot password?\" on the sign-in page to set a new one."
+msgstr "Choose \"Forgot password?\" on the sign-in page to set a new one."
+
+#: src/views/Main/components/VodPickerMainView.tsx:105
+msgid "Choose a file from your storage to stream as a live source."
+msgstr "Choose a file from your storage to stream as a live source."
+
+#: src/views/Billing/PaymentMethodStep.tsx:79
+#~ msgid "Choose a payment method"
+#~ msgstr "Choose a payment method"
+
+#: src/views/Settings/index.tsx:63
+msgid "Choose your preferred interface language."
+msgstr "Choose your preferred interface language."
+
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:506
+#: src/views/Mobile/admin/pages/MPageUsers.tsx:284
+msgid "Clear search"
+msgstr "Clear search"
+
+#: src/views/Main/components/SourcePanel.tsx:180
+msgid "Clear selection"
+msgstr "Clear selection"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:201
+msgid "client.example.com"
+msgstr "client.example.com"
+
+#: src/components/VodPreviewDialog.tsx:73
+#: src/views/Admin/BreadPlay.tsx:315
+#: src/views/Admin/Dataplanes.tsx:218
+#: src/views/Admin/Users.tsx:387
+#: src/views/Billing/ExtraQuotaModal.tsx:120
+#: src/views/Billing/PlanUpgradeModal.tsx:79
+#: src/views/Main/components/AddMemberModal.tsx:145
+#: src/views/Main/components/ManageInviteLinksModal.tsx:130
+#: src/views/Main/components/ManageInviteLinksModal.tsx:276
+#: src/views/Main/components/StreamSettingsModal.tsx:326
+#: src/views/Main/components/TransferOwnershipModal.tsx:78
+#: src/views/Mobile/components/MDrawer.tsx:167
+#: src/views/Mobile/components/MSheet.tsx:89
+#: src/views/Projects/CreateProjectModal.tsx:66
+msgid "Close"
+msgstr "Close"
+
+#: src/views/Storage/index.tsx:187
+msgid "complete"
+msgstr "complete"
+
+#: src/views/Billing/ExtraQuotaModal.tsx:118
+#: src/views/Billing/PaymentMethodStep.tsx:53
+#: src/views/Billing/PlanUpgradeModal.tsx:77
+msgid "Complete Payment"
+msgstr "Complete Payment"
+
+#: src/views/Billing/PricingTable.tsx:188
+msgid "Concurrent inputs"
+msgstr "Concurrent inputs"
+
+#: src/components/ui/ConfirmDialog.tsx:81
+#: src/views/InviteClaim/index.tsx:173
+msgid "Confirm"
+msgstr "Confirm"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:88
+msgid "Connect your encoder"
+msgstr "Connect your encoder"
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:239
+#: src/views/Main/components/LiveAnalyticsView.tsx:293
+msgid "Connected"
+msgstr "Connected"
+
+#: src/views/Main/index.tsx:601
+msgid "Connection lost — reconnecting…"
+msgstr "Connection lost — reconnecting…"
+
+#: src/views/Billing/ExtraQuotaModal.tsx:218
+msgid "Continue"
+msgstr "Continue"
+
+#: src/views/Admin/AddDataplaneModal.tsx:218
+msgid "Copied!"
+msgstr "Copied!"
+
+#: src/components/CopyField.tsx:78
+#: src/components/CopyField.tsx:84
+#: src/views/Admin/AddDataplaneModal.tsx:218
+#: src/views/Admin/AddDataplaneModal.tsx:261
+#: src/views/Admin/Dataplanes.tsx:722
+#: src/views/Admin/Dataplanes.tsx:762
+#: src/views/Main/components/ManageInviteLinksModal.tsx:191
+msgid "Copy"
+msgstr "Copy"
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:249
+msgid "Copy link"
+msgstr "Copy link"
+
+#: src/views/Admin/BreadPlay.tsx:171
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:205
+msgid "Could not load this account's BreadPlay billing."
+msgstr "Could not load this account's BreadPlay billing."
+
+#: src/components/Sidebar.tsx:230
+msgid "Couldn't open account settings. Try again."
+msgstr "Couldn't open account settings. Try again."
+
+#: src/views/Admin/Regions.tsx:215
+#: src/views/Admin/Regions.tsx:247
+msgid "Country Flag"
+msgstr "Country Flag"
+
+#: src/views/Admin/Dataplanes.tsx:434
+msgid "CPU"
+msgstr "CPU"
+
+#: src/views/Admin/Regions.tsx:227
+#: src/views/Main/components/ManageInviteLinksModal.tsx:165
+#: src/views/Projects/CreateProjectModal.tsx:129
+msgid "Create"
+msgstr "Create"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:699
+msgid "Create a pull link to let other software pull this stream. Each link uses its own key — sharing it never exposes your stream key."
+msgstr "Create a pull link to let other software pull this stream. Each link uses its own key — sharing it never exposes your stream key."
+
+#: src/views/Admin/AddDataplaneModal.tsx:500
+msgid "Create Data Plane"
+msgstr "Create Data Plane"
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:139
+msgid "Create link with role:"
+msgstr "Create link with role:"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:746
+msgid "Create pull link"
+msgstr "Create pull link"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:245
+msgid "Create viewer link"
+msgstr "Create viewer link"
+
+#: src/views/Projects/index.tsx:140
+msgid "Create your first project to get a stream key and go live in minutes."
+msgstr "Create your first project to get a stream key and go live in minutes."
+
+#: src/views/Admin/Payments.tsx:123
+#: src/views/Admin/Storage.tsx:416
+#: src/views/Main/components/ManageInviteLinksModal.tsx:217
+msgid "Created"
+msgstr "Created"
+
+#: src/views/Admin/AddDataplaneModal.tsx:500
+msgid "Creating..."
+msgstr "Creating..."
+
+#: src/views/Analytics/index.tsx:149
+msgid "Cumulative"
+msgstr "Cumulative"
+
+#: src/views/Billing/pricing.ts:50
+msgid "Current plan"
+msgstr "Current plan"
+
+#: src/views/Billing/index.tsx:209
+msgid "Current Plan"
+msgstr "Current Plan"
+
+#: src/views/Destinations/DestinationForm.tsx:173
+msgid "Custom"
+msgstr "Custom"
+
+#: src/views/Billing/ExtraQuotaModal.tsx:170
+msgid "Custom amount (GB)"
+msgstr "Custom amount (GB)"
+
+#: src/views/Billing/PricingTable.tsx:186
+msgid "Data"
+msgstr "Data"
+
+#: src/views/Admin/AddDataplaneModal.tsx:166
+msgid "Data Plane Created!"
+msgstr "Data Plane Created!"
+
+#: src/views/Settings/DataPlanes/index.tsx:142
+#~ msgid "Data plane registered"
+#~ msgstr "Data plane registered"
+
+#: src/views/Settings/index.tsx:145
+#~ msgid "Data planes"
+#~ msgstr "Data planes"
+
+#: src/views/Admin/Dataplanes.tsx:399
+msgid "Data Planes"
+msgstr "Data Planes"
+
+#. placeholder {0}: result.dataplane.name
+#: src/views/Admin/AddDataplaneModal.tsx:178
+msgid "Dataplane \"{0}\" has been created. Save the enrollment URL - it will not be shown again."
+msgstr "Dataplane \"{0}\" has been created. Save the enrollment URL - it will not be shown again."
+
+#: src/views/Admin/index.tsx:75
+msgid "Dataplanes"
+msgstr "Dataplanes"
+
+#: src/views/Admin/Overview.tsx:109
+msgid "Dataplanes Online"
+msgstr "Dataplanes Online"
+
+#: src/views/Billing/index.tsx:478
+#: src/views/Storage/index.tsx:395
+msgid "Date"
+msgstr "Date"
+
+#: src/views/Billing/PassesSection.tsx:25
+msgid "day"
+msgstr "day"
+
+#: src/views/Admin/BreadPlay.tsx:268
+#: src/views/Admin/Users.tsx:324
+#: src/views/Billing/PricingTable.tsx:29
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:322
+msgid "Day"
+msgstr "Day"
+
+#: src/views/Billing/index.tsx:134
+#~ msgid "Day pass · until {untilDateTime}"
+#~ msgstr "Day pass · until {untilDateTime}"
+
+#: src/views/Admin/Settings.tsx:227
+msgid "DB Override"
+msgstr "DB Override"
+
+#: src/components/PendingInvitationsBell.tsx:255
+msgid "Decline"
+msgstr "Decline"
+
+#. placeholder {0}: String(setting.value)
+#: src/views/Admin/Settings.tsx:151
+msgid "Default: {0}"
+msgstr "Default: {0}"
+
+#: src/views/Main/components/LiveStreamView.tsx:292
+msgid "Delay"
+msgstr "Delay"
+
+#: src/components/ui/ConfirmDialog.tsx:81
+#: src/views/Admin/AutoscalePools.tsx:100
+#: src/views/Admin/AutoscalePools.tsx:182
+#: src/views/Admin/Regions.tsx:102
+#: src/views/Admin/Regions.tsx:172
+#: src/views/Admin/Regions.tsx:184
+#: src/views/Admin/Regions.tsx:185
+#: src/views/Admin/Storage.tsx:153
+#: src/views/Admin/Storage.tsx:161
+#: src/views/Admin/Storage.tsx:162
+#: src/views/Admin/Storage.tsx:210
+#: src/views/Admin/Storage.tsx:365
+#: src/views/Main/components/EditDestinationDialog.tsx:285
+#: src/views/Projects/index.tsx:353
+#: src/views/Storage/index.tsx:307
+#: src/views/Storage/index.tsx:345
+#: src/views/Storage/index.tsx:456
+#: src/views/Storage/index.tsx:522
+msgid "Delete"
+msgstr "Delete"
+
+#. placeholder {0}: vod.name
+#: src/views/Admin/Storage.tsx:359
+#: src/views/Storage/index.tsx:76
+msgid "Delete \"{0}\"?"
+msgstr "Delete \"{0}\"?"
+
+#: src/views/Projects/index.tsx:67
+msgid "Delete project \"{projectName}\"?"
+msgstr "Delete project \"{projectName}\"?"
+
+#: src/views/Storage/index.tsx:461
+#: src/views/Storage/index.tsx:527
+msgid "Delete recording"
+msgstr "Delete recording"
+
+#. placeholder {0}: region.label
+#: src/views/Admin/Regions.tsx:99
+msgid "Delete region \"{0}\"?"
+msgstr "Delete region \"{0}\"?"
+
+#. placeholder {0}: regionName(region)
+#: src/views/Admin/AutoscalePools.tsx:97
+msgid "Delete the pool for {0}?"
+msgstr "Delete the pool for {0}?"
+
+#: src/views/Main/index.tsx:313
+msgid "Delete this destination?"
+msgstr "Delete this destination?"
+
+#: src/views/Admin/Storage.tsx:204
+#: src/views/Storage/index.tsx:103
+msgid "Delete this recording?"
+msgstr "Delete this recording?"
+
+#: src/views/Storage/index.tsx:308
+#: src/views/Storage/index.tsx:348
+msgid "Delete video"
+msgstr "Delete video"
+
+#: src/views/Admin/Storage.tsx:122
+msgid "Deleted user"
+msgstr "Deleted user"
+
+#: src/views/Billing/index.tsx:479
+msgid "Description"
+msgstr "Description"
+
+#. placeholder {0}: String(data.dest_name ?? '')
+#: src/views/Main/index.tsx:127
+msgid "Destination {0} failed"
+msgstr "Destination {0} failed"
+
+#: src/views/Main/index.tsx:321
+msgid "Destination deleted"
+msgstr "Destination deleted"
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:319
+msgid "Destination Health"
+msgstr "Destination Health"
+
+#: src/views/Admin/Dataplanes.tsx:170
+#: src/views/Analytics/index.tsx:423
+#: src/views/Billing/PricingTable.tsx:187
+#: src/views/Main/components/ChannelsPanel.tsx:191
+#: src/views/Main/index.tsx:587
+#: src/views/Projects/index.tsx:211
+msgid "Destinations"
+msgstr "Destinations"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:454
+msgid "Destinations disconnect immediately"
+msgstr "Destinations disconnect immediately"
+
+#: src/views/Admin/AutoscalePools.tsx:236
+msgid "DigitalOcean region slug, e.g. sgp1"
+msgstr "DigitalOcean region slug, e.g. sgp1"
+
+#: src/views/Admin/Dataplanes.tsx:40
+#: src/views/Admin/Settings.tsx:105
+msgid "Disabled"
+msgstr "Disabled"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:360
+#: src/views/Main/components/StreamSettingsModal.tsx:406
+msgid "Disconnect protection"
+msgstr "Disconnect protection"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:414
+msgid "Disconnect protection is off while stream delay is on."
+msgstr "Disconnect protection is off while stream delay is on."
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:243
+msgid "Disconnected"
+msgstr "Disconnected"
+
+#: src/views/Admin/Dataplanes.tsx:436
+msgid "Disk %"
+msgstr "Disk %"
+
+#: src/views/Admin/AddDataplaneModal.tsx:275
+#: src/views/Admin/Dataplanes.tsx:774
+msgid "Done"
+msgstr "Done"
+
+#: src/views/Storage/index.tsx:446
+#: src/views/Storage/index.tsx:509
+msgid "Download"
+msgstr "Download"
+
+#: src/views/Storage/index.tsx:447
+#: src/views/Storage/index.tsx:512
+msgid "Download recording"
+msgstr "Download recording"
+
+#: src/views/Storage/index.tsx:260
+msgid "Drag and drop video files here"
+msgstr "Drag and drop video files here"
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:535
+#: src/views/Main/components/LiveAnalyticsView.tsx:780
+msgid "Dropped"
+msgstr "Dropped"
+
+#: src/views/Admin/Storage.tsx:414
+#: src/views/Analytics/index.tsx:235
+#: src/views/Storage/index.tsx:282
+#: src/views/Storage/index.tsx:398
+msgid "Duration"
+msgstr "Duration"
+
+#: src/views/Main/components/SchedulePlayoutDialog.tsx:179
+msgid "Duration (minutes)"
+msgstr "Duration (minutes)"
+
+#: src/views/Billing/PricingTable.tsx:168
+#~ msgid "DVR"
+#~ msgstr "DVR"
+
+#: src/views/Admin/Storage.tsx:209
+msgid "e.g. abuse report #1234"
+msgstr "e.g. abuse report #1234"
+
+#: src/views/Admin/Storage.tsx:364
+msgid "e.g. copyright takedown #1234"
+msgstr "e.g. copyright takedown #1234"
+
+#: src/views/Settings/DataPlanes/CreateForm.tsx:111
+#~ msgid "e.g. dp.example.com"
+#~ msgstr "e.g. dp.example.com"
+
+#: src/views/Projects/CreateProjectModal.tsx:80
+msgid "e.g. Live April 19"
+msgstr "e.g. Live April 19"
+
+#: src/views/Admin/AddDataplaneModal.tsx:368
+msgid "e.g. live.example.com"
+msgstr "e.g. live.example.com"
+
+#: src/views/Admin/AutoscalePools.tsx:237
+msgid "e.g. s-1vcpu-1gb"
+msgstr "e.g. s-1vcpu-1gb"
+
+#: src/views/Settings/DataPlanes/CreateForm.tsx:98
+#~ msgid "e.g. us-east-1"
+#~ msgstr "e.g. us-east-1"
+
+#: src/views/Admin/AutoscalePools.tsx:237
+msgid "e.g. vc2-1c-1gb"
+msgstr "e.g. vc2-1c-1gb"
+
+#: src/views/Admin/AutoscalePools.tsx:179
+#: src/views/Admin/Regions.tsx:169
+#: src/views/Admin/Regions.tsx:179
+#: src/views/Admin/Regions.tsx:180
+msgid "Edit"
+msgstr "Edit"
+
+#: src/views/Main/components/ChannelsPanel.tsx:331
+msgid "Edit destination"
+msgstr "Edit destination"
+
+#: src/views/Main/components/EditDestinationDialog.tsx:148
+msgid "Edit Destination"
+msgstr "Edit Destination"
+
+#: src/views/Admin/Regions.tsx:233
+msgid "Edit Region"
+msgstr "Edit Region"
+
+#: src/views/Admin/Dataplanes.tsx:128
+#: src/views/Analytics/index.tsx:202
+#: src/views/Analytics/index.tsx:235
+#: src/views/Main/components/LiveAnalyticsView.tsx:429
+#: src/views/Main/components/LiveAnalyticsView.tsx:677
+msgid "Egress"
+msgstr "Egress"
+
+#: src/views/Main/components/ProjectMembersPanel.tsx:213
+msgid "Email"
+msgstr "Email"
+
+#: src/views/Main/components/AddMemberModal.tsx:189
+msgid "Email address"
+msgstr "Email address"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:226
+msgid "Embed code"
+msgstr "Embed code"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:39
+msgid "Embedded on listed domains"
+msgstr "Embedded on listed domains"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:510
+msgid "Emergency playback"
+msgstr "Emergency playback"
+
+#: src/views/Main/components/LiveStreamView.tsx:94
+msgid "Emergency video unavailable. Replaying the last captured frames."
+msgstr "Emergency video unavailable. Replaying the last captured frames."
+
+#: src/views/Storage/index.tsx:384
+msgid "Enable recording on a live stream to save it here."
+msgstr "Enable recording on a live stream to save it here."
+
+#: src/views/Admin/Settings.tsx:105
+msgid "Enabled"
+msgstr "Enabled"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:154
+msgid "Encoder connection"
+msgstr "Encoder connection"
+
+#: src/views/Analytics/index.tsx:235
+msgid "End Time"
+msgstr "End Time"
+
+#: src/views/Admin/BreadPlay.tsx:304
+#: src/views/Admin/Storage.tsx:261
+#: src/views/Admin/Users.tsx:360
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:381
+msgid "Ended"
+msgstr "Ended"
+
+#. placeholder {0}: new Date(p.ends_at).toLocaleDateString(i18n.locale)
+#: src/views/Billing/PassesSection.tsx:90
+msgid "ended {0}"
+msgstr "ended {0}"
+
+#. placeholder {0}: formatSpan(activeSession?.delayRemainingSeconds ?? 0)
+#: src/views/Main/components/LiveStreamView.tsx:213
+msgid "Ends in {0}"
+msgstr "Ends in {0}"
+
+#: src/views/Settings/DataPlanes/index.tsx:173
+#~ msgid "Enrollment token"
+#~ msgstr "Enrollment token"
+
+#: src/views/Admin/Dataplanes.tsx:689
+msgid "Enrollment URL"
+msgstr "Enrollment URL"
+
+#: src/views/Admin/AddDataplaneModal.tsx:185
+msgid "Enrollment URL (save this!)"
+msgstr "Enrollment URL (save this!)"
+
+#. placeholder {0}: menuProject.name
+#: src/views/Projects/index.tsx:87
+msgid "Enter a new name for \"{0}\"."
+msgstr "Enter a new name for \"{0}\"."
+
+#: src/views/Admin/Settings.tsx:139
+msgid "Enter value"
+msgstr "Enter value"
+
+#: src/views/Admin/Settings.tsx:408
+msgid "Environment variables are used as defaults. Database values set here take precedence. Secret values are encrypted and masked."
+msgstr "Environment variables are used as defaults. Database values set here take precedence. Secret values are encrypted and masked."
+
+#: src/views/Storage/index.tsx:192
+msgid "error"
+msgstr "error"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:115
+msgid "Every private viewer link signed with the old key stops working immediately."
+msgstr "Every private viewer link signed with the old key stops working immediately."
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:103
+msgid "Expired"
+msgstr "Expired"
+
+#: src/views/Admin/BreadPlay.tsx:229
+#: src/views/Admin/BreadPlay.tsx:393
+#: src/views/Main/components/ManageInviteLinksModal.tsx:220
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:267
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:571
+#: src/views/Storage/index.tsx:399
+msgid "Expires"
+msgstr "Expires"
+
+#: src/views/Admin/AddDataplaneModal.tsx:268
+#: src/views/Admin/Dataplanes.tsx:768
+msgid "Expires:"
+msgstr "Expires:"
+
+#: src/views/Admin/BreadPlay.tsx:394
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:580
+msgid "Extra hours"
+msgstr "Extra hours"
+
+#: src/views/Admin/BreadPlay.tsx:192
+#: src/views/Admin/Users.tsx:260
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:230
+msgid "Extra pool"
+msgstr "Extra pool"
+
+#: src/views/Billing/index.tsx:391
+msgid "Extra Quota"
+msgstr "Extra Quota"
+
+#: src/views/Billing/index.tsx:35
+msgid "Failed"
+msgstr "Failed"
+
+#: src/views/InviteClaim/index.tsx:50
+msgid "Failed to accept the invitation. Please try again."
+msgstr "Failed to accept the invitation. Please try again."
+
+#: src/views/Destinations/DestinationForm.tsx:62
+msgid "Failed to add destination. Please try again."
+msgstr "Failed to add destination. Please try again."
+
+#: src/views/Main/components/AddMemberModal.tsx:86
+#~ msgid "Failed to add member. Check the user ID."
+#~ msgstr "Failed to add member. Check the user ID."
+
+#: src/views/Main/components/AddMemberModal.tsx:112
+msgid "Failed to add member. They may already be in this project."
+msgstr "Failed to add member. They may already be in this project."
+
+#: src/views/Billing/index.tsx:119
+msgid "Failed to cancel plan"
+msgstr "Failed to cancel plan"
+
+#: src/views/Admin/Users.tsx:233
+msgid "Failed to change role."
+msgstr "Failed to change role."
+
+#: src/views/Main/components/BreadPlayPanel.tsx:134
+msgid "Failed to create a viewer link"
+msgstr "Failed to create a viewer link"
+
+#: src/views/Admin/AddDataplaneModal.tsx:123
+msgid "Failed to create dataplane"
+msgstr "Failed to create dataplane"
+
+#: src/views/Admin/Dataplanes.tsx:343
+msgid "Failed to create enroll token."
+msgstr "Failed to create enroll token."
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:77
+msgid "Failed to create invite link."
+msgstr "Failed to create invite link."
+
+#: src/views/Billing/ExtraQuotaModal.tsx:86
+#: src/views/Billing/PlanUpgradeModal.tsx:42
+msgid "Failed to create payment. Please try again."
+msgstr "Failed to create payment. Please try again."
+
+#: src/views/Projects/CreateProjectModal.tsx:41
+msgid "Failed to create project. Please try again."
+msgstr "Failed to create project. Please try again."
+
+#: src/views/Admin/Regions.tsx:77
+msgid "Failed to create region"
+msgstr "Failed to create region"
+
+#: src/views/Admin/Dataplanes.tsx:322
+msgid "Failed to delete dataplane."
+msgstr "Failed to delete dataplane."
+
+#: src/views/Main/index.tsx:324
+msgid "Failed to delete destination"
+msgstr "Failed to delete destination"
+
+#: src/views/Projects/index.tsx:78
+msgid "Failed to delete project"
+msgstr "Failed to delete project"
+
+#: src/views/Admin/Storage.tsx:223
+#: src/views/Storage/index.tsx:124
+msgid "Failed to delete recording"
+msgstr "Failed to delete recording"
+
+#: src/views/Admin/Regions.tsx:109
+msgid "Failed to delete region"
+msgstr "Failed to delete region"
+
+#: src/views/Admin/AutoscalePools.tsx:107
+msgid "Failed to delete the pool."
+msgstr "Failed to delete the pool."
+
+#: src/views/Storage/index.tsx:93
+msgid "Failed to delete video"
+msgstr "Failed to delete video"
+
+#: src/views/Admin/Storage.tsx:378
+msgid "Failed to delete VOD"
+msgstr "Failed to delete VOD"
+
+#: src/views/Admin/AutoscalePools.tsx:61
+msgid "Failed to load autoscale pools."
+msgstr "Failed to load autoscale pools."
+
+#: src/views/Admin/BreadPlay.tsx:335
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:408
+msgid "Failed to load BreadPlay plans."
+msgstr "Failed to load BreadPlay plans."
+
+#: src/views/Main/components/BreadPlayPanel.tsx:76
+msgid "Failed to load BreadPlay settings"
+msgstr "Failed to load BreadPlay settings"
+
+#: src/App.tsx:129
+msgid "Failed to load configuration. Please retry."
+msgstr "Failed to load configuration. Please retry."
+
+#: src/views/Settings/DataPlanes/index.tsx:39
+#~ msgid "Failed to load data planes."
+#~ msgstr "Failed to load data planes."
+
+#: src/components/ui/PageState.tsx:32
+msgid "Failed to load data. Please check your connection and try again."
+msgstr "Failed to load data. Please check your connection and try again."
+
+#: src/views/Admin/Dataplanes.tsx:283
+#: src/views/Mobile/admin/pages/MPageDataplanes.tsx:146
+msgid "Failed to load dataplane analysis."
+msgstr "Failed to load dataplane analysis."
+
+#: src/views/Admin/Dataplanes.tsx:266
+#: src/views/Mobile/admin/pages/MPageDataplanes.tsx:133
+msgid "Failed to load dataplanes."
+msgstr "Failed to load dataplanes."
+
+#: src/views/Main/index.tsx:256
+msgid "Failed to load destinations"
+msgstr "Failed to load destinations"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:191
+msgid "Failed to load disconnect protection settings."
+msgstr "Failed to load disconnect protection settings."
+
+#: src/views/Admin/Overview.tsx:71
+#: src/views/Mobile/admin/pages/MPageOverview.tsx:50
+msgid "Failed to load overview data."
+msgstr "Failed to load overview data."
+
+#: src/views/Admin/index.tsx:68
+#: src/views/Admin/Users.tsx:408
+msgid "Failed to load plans."
+msgstr "Failed to load plans."
+
+#: src/components/VodPreviewDialog.tsx:80
+msgid "Failed to load preview. Please try again."
+msgstr "Failed to load preview. Please try again."
+
+#: src/views/Billing/ExtraQuotaModal.tsx:58
+msgid "Failed to load pricing"
+msgstr "Failed to load pricing"
+
+#: src/views/Main/index.tsx:95
+msgid "Failed to load project"
+msgstr "Failed to load project"
+
+#: src/views/Settings/DataPlanes/ShareDialog.tsx:57
+#~ msgid "Failed to load projects."
+#~ msgstr "Failed to load projects."
+
+#: src/views/Admin/Storage.tsx:189
+msgid "Failed to load recordings."
+msgstr "Failed to load recordings."
+
+#: src/views/Admin/AddDataplaneModal.tsx:82
+#: src/views/Admin/Regions.tsx:42
+msgid "Failed to load regions."
+msgstr "Failed to load regions."
+
+#: src/views/Main/index.tsx:276
+msgid "Failed to load servers"
+msgstr "Failed to load servers"
+
+#: src/views/Analytics/index.tsx:56
+msgid "Failed to load session detail"
+msgstr "Failed to load session detail"
+
+#: src/views/Admin/Settings.tsx:320
+msgid "Failed to load settings"
+msgstr "Failed to load settings"
+
+#: src/views/Mobile/admin/pages/MPageStorage.tsx:59
+msgid "Failed to load storage data."
+msgstr "Failed to load storage data."
+
+#: src/views/Main/components/StreamSettingsModal.tsx:209
+msgid "Failed to load stream delay settings."
+msgstr "Failed to load stream delay settings."
+
+#: src/views/Admin/BreadPlay.tsx:350
+#: src/views/Admin/Users.tsx:423
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:423
+#: src/views/Mobile/admin/pages/MPageUsers.tsx:212
+msgid "Failed to load users."
+msgstr "Failed to load users."
+
+#: src/views/Main/components/VodPickerMainView.tsx:48
+msgid "Failed to load VOD files"
+msgstr "Failed to load VOD files"
+
+#: src/views/Admin/Storage.tsx:346
+msgid "Failed to load VODs."
+msgstr "Failed to load VODs."
+
+#: src/App.tsx:85
+msgid "Failed to load your profile. Please check your connection and retry."
+msgstr "Failed to load your profile. Please check your connection and retry."
+
+#: src/views/Admin/Dataplanes.tsx:355
+msgid "Failed to provision a server."
+msgstr "Failed to provision a server."
+
+#: src/views/Projects/index.tsx:97
+msgid "Failed to rename project"
+msgstr "Failed to rename project"
+
+#: src/views/Billing/index.tsx:138
+msgid "Failed to resume plan"
+msgstr "Failed to resume plan"
+
+#: src/views/Admin/Settings.tsx:366
+msgid "Failed to revert {key}"
+msgstr "Failed to revert {key}"
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:89
+msgid "Failed to revoke invite link."
+msgstr "Failed to revoke invite link."
+
+#: src/views/Admin/Payments.tsx:94
+msgid "Failed to revoke payment"
+msgstr "Failed to revoke payment"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:125
+msgid "Failed to rotate the signing key"
+msgstr "Failed to rotate the signing key"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:91
+msgid "Failed to save access settings"
+msgstr "Failed to save access settings"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:244
+msgid "Failed to save disconnect protection settings."
+msgstr "Failed to save disconnect protection settings."
+
+#: src/views/Admin/Dataplanes.tsx:373
+msgid "Failed to save limits."
+msgstr "Failed to save limits."
+
+#: src/views/Main/components/StreamSettingsModal.tsx:224
+msgid "Failed to save stream delay settings."
+msgstr "Failed to save stream delay settings."
+
+#: src/views/Admin/AutoscalePools.tsx:91
+msgid "Failed to save the pool."
+msgstr "Failed to save the pool."
+
+#: src/views/Main/index.tsx:381
+msgid "Failed to schedule playout"
+msgstr "Failed to schedule playout"
+
+#: src/views/Main/components/AddMemberModal.tsx:96
+msgid "Failed to send invitation."
+msgstr "Failed to send invitation."
+
+#: src/views/Main/index.tsx:355
+msgid "Failed to start playout"
+msgstr "Failed to start playout"
+
+#: src/App.tsx:65
+msgid "Failed to start sign-in. Please retry."
+msgstr "Failed to start sign-in. Please retry."
+
+#: src/App.tsx:50
+msgid "Failed to start sign-in. Please try again."
+msgstr "Failed to start sign-in. Please try again."
+
+#: src/views/Main/index.tsx:365
+msgid "Failed to stop playout"
+msgstr "Failed to stop playout"
+
+#: src/views/Admin/Settings.tsx:343
+msgid "Failed to update {key}"
+msgstr "Failed to update {key}"
+
+#: src/views/Main/index.tsx:392
+msgid "Failed to update auto-record setting"
+msgstr "Failed to update auto-record setting"
+
+#: src/views/Billing/index.tsx:96
+#: src/views/Billing/index.tsx:107
+#~ msgid "Failed to update auto-reload settings"
+#~ msgstr "Failed to update auto-reload settings"
+
+#: src/views/Main/index.tsx:405
+#: src/views/Main/index.tsx:420
+msgid "Failed to update recording"
+msgstr "Failed to update recording"
+
+#: src/views/Admin/Regions.tsx:93
+msgid "Failed to update region"
+msgstr "Failed to update region"
+
+#: src/views/Admin/Users.tsx:156
+#~ msgid "Failed to update user."
+#~ msgstr "Failed to update user."
+
+#. placeholder {0}: file.name
+#: src/views/Storage/index.tsx:67
+msgid "Failed to upload \"{0}\""
+msgstr "Failed to upload \"{0}\""
+
+#: src/views/Main/components/VodPickerMainView.tsx:64
+msgid "Failed to upload file"
+msgstr "Failed to upload file"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:577
+msgid "Fallback video"
+msgstr "Fallback video"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:99
+msgid "FFmpeg hls_segment_filename with strftime: %Y %m %d %H %M %S, and %%04d for the segment number. Blank uses seg_<number>.ts."
+msgstr "FFmpeg hls_segment_filename with strftime: %Y %m %d %H %M %S, and %%04d for the segment number. Blank uses seg_<number>.ts."
+
+#: src/views/Main/components/StreamSettingsModal.tsx:258
+msgid "File exceeds {maxFallbackMB} MB limit for your plan"
+msgstr "File exceeds {maxFallbackMB} MB limit for your plan"
+
+#: src/views/Main/components/VodPickerMainView.tsx:61
+msgid "File uploaded successfully"
+msgstr "File uploaded successfully"
+
+#: src/views/Storage/index.tsx:190
+msgid "finalizing"
+msgstr "finalizing"
+
+#: src/views/Admin/Regions.tsx:132
+msgid "Flag"
+msgstr "Flag"
+
+#: src/views/Main/components/SourcePanel.tsx:202
+msgid "Follow primary server"
+msgstr "Follow primary server"
+
+#: src/views/Billing/PlanUpgradeModal.tsx:167
+#~ msgid "forever"
+#~ msgstr "forever"
+
+#: src/views/Main/components/SourcePanel.tsx:223
+msgid "Forever"
+msgstr "Forever"
+
+#: src/components/Sidebar.tsx:200
+msgid "Free"
+msgstr "Free"
+
+#: src/views/Billing/index.tsx:420
+msgid "Free (same server)"
+msgstr "Free (same server)"
+
+#: src/components/ServerSelect.tsx:21
+#: src/views/Admin/Dataplanes.tsx:458
+msgid "Full"
+msgstr "Full"
+
+#: src/misc/HLSPlayer.tsx:621
+#: src/misc/HLSPlayer.tsx:622
+msgid "Fullscreen"
+msgstr "Fullscreen"
+
+#: src/views/Storage/index.tsx:146
+#: src/views/Storage/index.tsx:163
+msgid "GB"
+msgstr "GB"
+
+#: src/views/Billing/PassesSection.tsx:50
+msgid "Get a pass"
+msgstr "Get a pass"
+
+#: src/views/InviteClaim/index.tsx:80
+msgid "Go to Home"
+msgstr "Go to Home"
+
+#: src/components/Sidebar.tsx:112
+#~ msgid "Go to landing page"
+#~ msgstr "Go to landing page"
+
+#: src/views/Admin/BreadPlay.tsx:241
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:284
+msgid "Grant Extra Hours"
+msgstr "Grant Extra Hours"
+
+#: src/views/Admin/Users.tsx:297
+msgid "Grant Extra Quota (GB)"
+msgstr "Grant Extra Quota (GB)"
+
+#: src/views/Admin/BreadPlay.tsx:253
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:297
+msgid "Grant Hours"
+msgstr "Grant Hours"
+
+#: src/views/Admin/BreadPlay.tsx:257
+#: src/views/Admin/BreadPlay.tsx:273
+#: src/views/Admin/Users.tsx:313
+#: src/views/Admin/Users.tsx:329
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:302
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:329
+msgid "Grant Pass"
+msgstr "Grant Pass"
+
+#: src/views/Admin/Users.tsx:309
+msgid "Grant Quota"
+msgstr "Grant Quota"
+
+#: src/components/CopyField.tsx:69
+msgid "Hide"
+msgstr "Hide"
+
+#: src/views/Main/components/EditDestinationDialog.tsx:200
+msgid "Hide passphrase"
+msgstr "Hide passphrase"
+
+#: src/views/Destinations/Services/YouTubeHLS.tsx:29
+#: src/views/Main/components/EditDestinationDialog.tsx:245
+msgid "Hide stream key"
+msgstr "Hide stream key"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:79
+msgid "Hide token"
+msgstr "Hide token"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:548
+msgid "Hold duration: {dpHoldSeconds}s"
+msgstr "Hold duration: {dpHoldSeconds}s"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:477
+msgid "Hold last segment"
+msgstr "Hold last segment"
+
+#: src/views/Main/components/LiveStreamView.tsx:300
+msgid "Holding"
+msgstr "Holding"
+
+#: src/misc/BottomNav.tsx:24
+msgid "Home"
+msgstr "Home"
+
+#: src/views/Admin/BreadPlay.tsx:246
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:290
+msgid "Hours"
+msgstr "Hours"
+
+#: src/views/Admin/BreadPlay.tsx:145
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:180
+msgid "Hours granted."
+msgstr "Hours granted."
+
+#: src/views/Main/components/BreadPlayPanel.tsx:259
+msgid "Hours streamed this month"
+msgstr "Hours streamed this month"
+
+#: src/views/Settings/DataPlanes/CreateForm.tsx:141
+#~ msgid "HTTP port"
+#~ msgstr "HTTP port"
+
+#: src/views/Admin/AddDataplaneModal.tsx:426
+msgid "HTTP Port"
+msgstr "HTTP Port"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:23
+#~ msgid "HTTPS only. If the URL contains the file placeholder the file name goes there; otherwise it is added to the end."
+#~ msgstr "HTTPS only. If the URL contains the file placeholder the file name goes there; otherwise it is added to the end."
+
+#: src/views/Admin/AddDataplaneModal.tsx:441
+msgid "HTTPS Port"
+msgstr "HTTPS Port"
+
+#: src/views/Settings/DataPlanes/CreateForm.tsx:174
+#~ msgid "I accept the <0>Terms of Service</0> for running a BYO data plane."
+#~ msgstr "I accept the <0>Terms of Service</0> for running a BYO data plane."
+
+#: src/views/Admin/Regions.tsx:133
+#: src/views/Admin/Regions.tsx:202
+#: src/views/Admin/Storage.tsx:256
+msgid "ID"
+msgstr "ID"
+
+#: src/views/Admin/AutoscalePools.tsx:238
+msgid "Image"
+msgstr "Image"
+
+#: src/views/Admin/AutoscalePools.tsx:238
+msgid "Image slug, e.g. ubuntu-24-04-x64"
+msgstr "Image slug, e.g. ubuntu-24-04-x64"
+
+#: src/views/Admin/AutoscalePools.tsx:221
+msgid "inactive"
+msgstr "inactive"
+
+#: src/views/Admin/Regions.tsx:158
+msgid "Inactive"
+msgstr "Inactive"
+
+#: src/views/Billing/pricing.ts:51
+msgid "Included"
+msgstr "Included"
+
+#: src/views/Admin/Dataplanes.tsx:118
+#: src/views/Analytics/index.tsx:202
+#: src/views/Analytics/index.tsx:235
+msgid "Ingress"
+msgstr "Ingress"
+
+#: src/views/Main/components/LiveStreamView.tsx:140
+msgid "Input"
+msgstr "Input"
+
+#: src/views/Settings/DataPlanes/index.tsx:171
+#~ msgid "Install command"
+#~ msgstr "Install command"
+
+#: src/views/Destinations/Services/Owncast.tsx:12
+#: src/views/Destinations/Services/PeerTube.tsx:12
+#~ msgid "Instance RTMP URL"
+#~ msgstr "Instance RTMP URL"
+
+#: src/views/Storage/index.tsx:191
+msgid "interrupted"
+msgstr "interrupted"
+
+#: src/views/InviteClaim/index.tsx:70
+msgid "Invalid Invitation"
+msgstr "Invalid Invitation"
+
+#: src/views/Admin/Users.tsx:232
+msgid "Invalid role."
+msgstr "Invalid role."
+
+#: src/views/Main/components/AddMemberModal.tsx:88
+msgid "Invitation sent successfully."
+msgstr "Invitation sent successfully."
+
+#: src/views/InviteClaim/index.tsx:123
+msgid "Invitation to {projectName}"
+msgstr "Invitation to {projectName}"
+
+#: src/components/PendingInvitationsBell.tsx:98
+#: src/components/PendingInvitationsBell.tsx:122
+#: src/components/PendingInvitationsBell.tsx:149
+#: src/components/PendingInvitationsBell.tsx:194
+msgid "Invitations"
+msgstr "Invitations"
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:75
+msgid "Invite link created."
+msgstr "Invite link created."
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:87
+msgid "Invite link revoked."
+msgstr "Invite link revoked."
+
+#: src/views/Main/components/ProjectMembersPanel.tsx:179
+msgid "Invite links"
+msgstr "Invite links"
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:128
+msgid "Invite Links"
+msgstr "Invite Links"
+
+#: src/components/PendingInvitationsBell.tsx:238
+msgid "Invited by {email}"
+msgstr "Invited by {email}"
+
+#: src/views/Billing/index.tsx:468
+msgid "Invoices"
+msgstr "Invoices"
+
+#: src/views/InviteClaim/index.tsx:152
+msgid "Join {projectName} as {role}?"
+msgstr "Join {projectName} as {role}?"
+
+#: src/views/InviteClaim/index.tsx:149
+msgid "Join Project"
+msgstr "Join Project"
+
+#: src/views/Admin/Users.tsx:262
+#: src/views/Admin/Users.tsx:514
+msgid "Joined"
+msgstr "Joined"
+
+#: src/views/Storage/index.tsx:146
+msgid "KB"
+msgstr "KB"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:409
+msgid "Keep your outbound streams alive when your encoder disconnects."
+msgstr "Keep your outbound streams alive when your encoder disconnects."
+
+#: src/views/Billing/PricingTable.tsx:44
+msgid "kept {retentionDays} days"
+msgstr "kept {retentionDays} days"
+
+#: src/views/Admin/Regions.tsx:134
+#: src/views/Admin/Regions.tsx:203
+#: src/views/Admin/Regions.tsx:235
+msgid "Label"
+msgstr "Label"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:722
+msgid "Label (e.g. OBS studio)"
+msgstr "Label (e.g. OBS studio)"
+
+#: src/views/Settings/index.tsx:59
+msgid "Language"
+msgstr "Language"
+
+#: src/views/Projects/index.tsx:211
+msgid "Last edited"
+msgstr "Last edited"
+
+#: src/views/Admin/Dataplanes.tsx:210
+msgid "Last heartbeat:"
+msgstr "Last heartbeat:"
+
+#: src/views/Admin/Users.tsx:261
+msgid "Last login"
+msgstr "Last login"
+
+#. placeholder {0}: new Date(p.last_failed_at).toLocaleString()
+#: src/views/Admin/AutoscalePools.tsx:155
+msgid "Last provisioning failed {0}"
+msgstr "Last provisioning failed {0}"
+
+#. placeholder {0}: new Date(setting.updated_at).toLocaleString()
+#: src/views/Admin/Settings.tsx:270
+msgid "Last updated: {0}"
+msgstr "Last updated: {0}"
+
+#: src/views/Destinations/Services/SRT.tsx:48
+msgid "Latency (ms)"
+msgstr "Latency (ms)"
+
+#: src/views/Main/components/LeaveProjectDialog.tsx:74
+msgid "Leave"
+msgstr "Leave"
+
+#: src/views/Destinations/Services/SRT.tsx:45
+msgid "Leave blank for an unencrypted SRT connection (10–79 characters if set)."
+msgstr "Leave blank for an unencrypted SRT connection (10–79 characters if set)."
+
+#: src/views/Main/components/ProjectMembersPanel.tsx:201
+msgid "Leave project"
+msgstr "Leave project"
+
+#: src/views/Main/components/LeaveProjectDialog.tsx:52
+msgid "Leave Project"
+msgstr "Leave Project"
+
+#: src/views/Admin/BreadPlay.tsx:191
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:229
+msgid "Left"
+msgstr "Left"
+
+#: src/views/Admin/AddDataplaneModal.tsx:481
+msgid "Let's Encrypt (Staging)"
+msgstr "Let's Encrypt (Staging)"
+
+#: src/views/Admin/Dataplanes.tsx:635
+msgid "Limits"
+msgstr "Limits"
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:96
+msgid "Link copied to clipboard."
+msgstr "Link copied to clipboard."
+
+#: src/views/Main/components/BreadPlayPanel.tsx:235
+msgid "Link lifetime"
+msgstr "Link lifetime"
+
+#. placeholder {0}: s.source_project_name
+#: src/views/Analytics/index.tsx:256
+msgid "Linked from {0}"
+msgstr "Linked from {0}"
+
+#: src/views/Projects/index.tsx:168
+#: src/views/Projects/index.tsx:294
+msgid "Live"
+msgstr "Live"
+
+#: src/views/Main/components/TopBar.tsx:97
+msgid "LIVE"
+msgstr "LIVE"
+
+#: src/views/Main/components/SourcePanel.tsx:307
+msgid "Live Now"
+msgstr "Live Now"
+
+#: src/views/Main/index.tsx:469
+msgid "Live stats"
+msgstr "Live stats"
+
+#: src/views/Admin/Settings.tsx:374
+msgid "Loading settings..."
+msgstr "Loading settings..."
+
+#: src/views/Admin/BreadPlay.tsx:172
+#: src/views/Admin/BreadPlay.tsx:383
+#: src/views/Admin/Overview.tsx:88
+#: src/views/Admin/Storage.tsx:230
+#: src/views/Admin/Storage.tsx:385
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:210
+msgid "Loading..."
+msgstr "Loading..."
+
+#: src/views/Analytics/index.tsx:287
+msgid "Loading…"
+msgstr "Loading…"
+
+#: src/views/Main/components/SourcePanel.tsx:209
+msgid "Loop"
+msgstr "Loop"
+
+#: src/views/Main/components/SchedulePlayoutDialog.tsx:140
+msgid "Loop mode"
+msgstr "Loop mode"
+
+#: src/components/Sidebar.tsx:213
+msgid "Manage account"
+msgstr "Manage account"
+
+#: src/views/Admin/index.tsx:115
+#~ msgid "Manage users, dataplanes, and system settings"
+#~ msgstr "Manage users, dataplanes, and system settings"
+
+#: src/views/Billing/index.tsx:200
+msgid "Manage your plan and bandwidth quota."
+msgstr "Manage your plan and bandwidth quota."
+
+#. placeholder {0}: pk.maxConcurrentViewers
+#: src/views/Main/components/StreamSettingsModal.tsx:784
+msgid "max {0} viewers"
+msgstr "max {0} viewers"
+
+#: src/views/Admin/AutoscalePools.tsx:140
+msgid "Max Auto"
+msgstr "Max Auto"
+
+#: src/views/Admin/AutoscalePools.tsx:242
+msgid "Max auto servers"
+msgstr "Max auto servers"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:735
+msgid "Max viewers (optional)"
+msgstr "Max viewers (optional)"
+
+#: src/views/Storage/index.tsx:146
+msgid "MB"
+msgstr "MB"
+
+#: src/views/Admin/Dataplanes.tsx:378
+#~ msgid "Mem (MB)"
+#~ msgstr "Mem (MB)"
+
+#: src/views/Admin/Dataplanes.tsx:435
+msgid "Mem %"
+msgstr "Mem %"
+
+#: src/views/Main/components/AddMemberModal.tsx:108
+msgid "Member added successfully."
+msgstr "Member added successfully."
+
+#: src/views/Main/components/StreamSettingsModal.tsx:362
+msgid "Members"
+msgstr "Members"
+
+#. placeholder {0}: members.length
+#: src/views/Main/components/ProjectMembersPanel.tsx:207
+msgid "Members ({0})"
+msgstr "Members ({0})"
+
+#: src/views/Admin/Regions.tsx:135
+msgid "Min Tier"
+msgstr "Min Tier"
+
+#: src/views/Admin/Regions.tsx:222
+#: src/views/Admin/Regions.tsx:254
+msgid "Minimum Plan Tier"
+msgstr "Minimum Plan Tier"
+
+#. placeholder {0}: quota.min_purchase_gb
+#: src/views/Billing/ExtraQuotaModal.tsx:208
+msgid "Minimum purchase is {0} GB"
+msgstr "Minimum purchase is {0} GB"
+
+#: src/views/Billing/ExtraQuotaModal.tsx:142
+msgid "Minimum purchase:"
+msgstr "Minimum purchase:"
+
+#: src/views/Main/components/SourcePanel.tsx:255
+msgid "Minutes"
+msgstr "Minutes"
+
+#: src/views/Storage/index.tsx:193
+msgid "Missing"
+msgstr "Missing"
+
+#: src/views/Admin/Dataplanes.tsx:533
+msgid "Monitor"
+msgstr "Monitor"
+
+#: src/views/Billing/PlanUpgradeModal.tsx:167
+#~ msgid "month"
+#~ msgstr "month"
+
+#: src/views/Billing/PricingTable.tsx:31
+msgid "Month"
+msgstr "Month"
+
+#: src/views/Billing/PlanUpgradeModal.tsx:120
+#~ msgid "Monthly"
+#~ msgstr "Monthly"
+
+#: src/views/Analytics/index.tsx:160
+#: src/views/Billing/index.tsx:247
+msgid "Monthly Bandwidth"
+msgstr "Monthly Bandwidth"
+
+#: src/views/Billing/index.tsx:154
+#~ msgid "Monthly billing"
+#~ msgstr "Monthly billing"
+
+#: src/views/Billing/index.tsx:157
+msgid "Monthly plan · until {untilDate}"
+msgstr "Monthly plan · until {untilDate}"
+
+#: src/views/Admin/AutoscalePools.tsx:241
+#: src/views/Admin/Dataplanes.tsx:647
+msgid "Monthly transfer (GB)"
+msgstr "Monthly transfer (GB)"
+
+#: src/views/Billing/PlanUpgradeModal.tsx:162
+#~ msgid "Most popular"
+#~ msgstr "Most popular"
+
+#: src/misc/HLSPlayer.tsx:540
+#: src/misc/HLSPlayer.tsx:541
+msgid "Muted"
+msgstr "Muted"
+
+#: src/views/Destinations/DestinationForm.tsx:173
+#~ msgid "My projects"
+#~ msgstr "My projects"
+
+#: src/views/Storage/index.tsx:180
+msgid "N/A"
+msgstr "N/A"
+
+#: src/views/Admin/AddDataplaneModal.tsx:305
+#: src/views/Admin/Dataplanes.tsx:430
+#: src/views/Admin/Storage.tsx:411
+#: src/views/Storage/index.tsx:282
+msgid "Name"
+msgstr "Name"
+
+#: src/views/Destinations/DestinationForm.tsx:311
+msgid "Name (optional)"
+msgstr "Name (optional)"
+
+#: src/views/Admin/AddDataplaneModal.tsx:93
+msgid "Name, region, and public hostname are required"
+msgstr "Name, region, and public hostname are required"
+
+#: src/views/Admin/AutoscalePools.tsx:138
+#: src/views/Admin/Dataplanes.tsx:437
+msgid "Network"
+msgstr "Network"
+
+#: src/views/Admin/AutoscalePools.tsx:240
+#: src/views/Admin/Dataplanes.tsx:639
+msgid "Network limit (Mbps)"
+msgstr "Network limit (Mbps)"
+
+#: src/views/Billing/UsdtPaymentStep.tsx:85
+msgid "Network: TRON (TRC20) only — sending on another network loses the funds."
+msgstr "Network: TRON (TRC20) only — sending on another network loses the funds."
+
+#: src/views/Admin/Settings.tsx:40
+msgid "Networking"
+msgstr "Networking"
+
+#: src/views/Admin/Dataplanes.tsx:673
+msgid "New Enrollment URL"
+msgstr "New Enrollment URL"
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:173
+msgid "New invite link created"
+msgstr "New invite link created"
+
+#: src/views/Projects/CreateProjectModal.tsx:64
+#: src/views/Projects/index.tsx:128
+#: src/views/Projects/index.tsx:141
+msgid "New Project"
+msgstr "New Project"
+
+#: src/views/Billing/PricingTable.tsx:42
+#: src/views/Billing/PricingTable.tsx:189
+msgid "No"
+msgstr "No"
+
+#: src/views/Admin/Dataplanes.tsx:203
+msgid "No active sessions"
+msgstr "No active sessions"
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:595
+#: src/views/Main/components/ViewersPanel.tsx:33
+msgid "No active viewers"
+msgstr "No active viewers"
+
+#: src/views/Admin/Dataplanes.tsx:588
+#~ msgid "No autoscale pools configured."
+#~ msgstr "No autoscale pools configured."
+
+#: src/views/Admin/Dataplanes.tsx:614
+msgid "No autoscale pools configured. Add one in the Autoscale tab."
+msgstr "No autoscale pools configured. Add one in the Autoscale tab."
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:302
+msgid "No backup source connected"
+msgstr "No backup source connected"
+
+#: src/views/Destinations/DestinationForm.tsx:223
+msgid "No BreadPlay projects you can link to"
+msgstr "No BreadPlay projects you can link to"
+
+#: src/views/Settings/DataPlanes/index.tsx:94
+#~ msgid "No data planes registered yet."
+#~ msgstr "No data planes registered yet."
+
+#: src/views/Mobile/admin/pages/MPageDataplanes.tsx:291
+msgid "No dataplanes found"
+msgstr "No dataplanes found"
+
+#: src/views/Main/components/ChannelsPanel.tsx:218
+msgid "No destinations"
+msgstr "No destinations"
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:332
+msgid "No destinations configured"
+msgstr "No destinations configured"
+
+#: src/views/Analytics/index.tsx:515
+msgid "No destinations, viewers, or recording."
+msgstr "No destinations, viewers, or recording."
+
+#: src/views/Billing/index.tsx:156
+msgid "No expiry"
+msgstr "No expiry"
+
+#: src/views/Main/components/ManageInviteLinksModal.tsx:207
+msgid "No invite links yet"
+msgstr "No invite links yet"
+
+#: src/views/Billing/index.tsx:472
+msgid "No invoices yet."
+msgstr "No invoices yet."
+
+#: src/views/Admin/BreadPlay.tsx:282
+#: src/views/Admin/Users.tsx:338
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:341
+msgid "No passes."
+msgstr "No passes."
+
+#: src/views/Admin/Payments.tsx:114
+msgid "No payments yet"
+msgstr "No payments yet"
+
+#: src/components/PendingInvitationsBell.tsx:202
+msgid "No pending invitations"
+msgstr "No pending invitations"
+
+#: src/views/Admin/AutoscalePools.tsx:194
+msgid "No pools yet"
+msgstr "No pools yet"
+
+#: src/views/Analytics/index.tsx:253
+msgid "No project"
+msgstr "No project"
+
+#: src/views/Settings/DataPlanes/ShareDialog.tsx:137
+#~ msgid "No projects found."
+#~ msgstr "No projects found."
+
+#: src/views/Projects/index.tsx:139
+msgid "No projects yet"
+msgstr "No projects yet"
+
+#: src/views/Destinations/DestinationForm.tsx:223
+msgid "No projects you can link to"
+msgstr "No projects you can link to"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:759
+msgid "No pull links yet — create one to let other software pull this stream."
+msgstr "No pull links yet — create one to let other software pull this stream."
+
+#: src/views/Admin/Overview.tsx:150
+#: src/views/Mobile/admin/pages/MPageOverview.tsx:236
+msgid "No recent activity"
+msgstr "No recent activity"
+
+#: src/views/Admin/Storage.tsx:239
+#: src/views/Mobile/admin/pages/MPageStorage.tsx:137
+msgid "No recordings found"
+msgstr "No recordings found"
+
+#: src/views/Storage/index.tsx:383
+msgid "No recordings yet"
+msgstr "No recordings yet"
+
+#: src/views/Analytics/index.tsx:169
+msgid "No sessions yet"
+msgstr "No sessions yet"
+
+#: src/views/Main/components/LiveStreamView.tsx:164
+msgid "No signal from source"
+msgstr "No signal from source"
+
+#: src/views/Billing/UsageByProject.tsx:33
+msgid "No traffic this period"
+msgstr "No traffic this period"
+
+#: src/views/Mobile/admin/pages/MPageUsers.tsx:385
+msgid "No users found"
+msgstr "No users found"
+
+#: src/views/Admin/BreadPlay.tsx:403
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:603
+msgid "No users match these filters."
+msgstr "No users match these filters."
+
+#: src/views/Main/components/AddMemberModal.tsx:212
+msgid "No users with that username"
+msgstr "No users with that username"
+
+#: src/views/Storage/index.tsx:271
+msgid "No videos yet"
+msgstr "No videos yet"
+
+#: src/views/Main/components/VodPickerMainView.tsx:112
+msgid "No VOD files available. Upload one below."
+msgstr "No VOD files available. Upload one below."
+
+#: src/views/Admin/Storage.tsx:394
+#: src/views/Mobile/admin/pages/MPageStorage.tsx:230
+msgid "No VODs found"
+msgstr "No VODs found"
+
+#: src/views/Billing/pricing.ts:53
+msgid "Not available in {currency}"
+msgstr "Not available in {currency}"
+
+#: src/views/Billing/ExtraQuotaModal.tsx:136
+msgid "Not available in this currency"
+msgstr "Not available in this currency"
+
+#: src/views/Billing/pricing.ts:47
+#~ msgid "Not available in USD"
+#~ msgstr "Not available in USD"
+
+#: src/views/Admin/Settings.tsx:61
+msgid "NOWPayments USDT hosted-invoice credentials"
+msgstr "NOWPayments USDT hosted-invoice credentials"
+
+#: src/views/Admin/AutoscalePools.tsx:168
+#: src/views/Main/components/StreamSettingsModal.tsx:391
+#: src/views/Main/components/StreamSettingsModal.tsx:451
+msgid "Off"
+msgstr "Off"
+
+#: src/views/Admin/Dataplanes.tsx:52
+#: src/views/Projects/index.tsx:168
+#: src/views/Projects/index.tsx:294
+msgid "Offline"
+msgstr "Offline"
+
+#: src/views/Admin/Settings.tsx:46
+msgid "OIDC role claim configuration"
+msgstr "OIDC role claim configuration"
+
+#: src/views/Admin/AutoscalePools.tsx:168
+msgid "On"
+msgstr "On"
+
+#: src/views/Main/components/SourcePanel.tsx:222
+msgid "Once"
+msgstr "Once"
+
+#: src/views/Admin/Dataplanes.tsx:52
+msgid "Online"
+msgstr "Online"
+
+#: src/views/Billing/ExtraQuotaModal.tsx:131
+#: src/views/Billing/PaymentMethodStep.tsx:71
+#: src/views/Billing/PricingTable.tsx:227
+msgid "Online payment is not open yet."
+msgstr "Online payment is not open yet."
+
+#: src/views/Storage/index.tsx:58
+msgid "Only video files can be uploaded"
+msgstr "Only video files can be uploaded"
+
+#: src/views/Main/index.tsx:587
+msgid "Open destinations panel"
+msgstr "Open destinations panel"
+
+#: src/views/Mobile/components/MTopBar.tsx:34
+msgid "Open menu"
+msgstr "Open menu"
+
+#: src/views/InviteClaim/index.tsx:109
+msgid "Open Project"
+msgstr "Open Project"
+
+#: src/views/Main/components/TopBar.tsx:141
+msgid "Open project settings"
+msgstr "Open project settings"
+
+#: src/views/Main/components/TopBar.tsx:140
+#~ msgid "Open stream settings"
+#~ msgstr "Open stream settings"
+
+#: src/views/Settings/DataPlanes/ShareDialog.tsx:85
+#~ msgid "Operation failed."
+#~ msgstr "Operation failed."
+
+#: src/views/Admin/Payments.tsx:126
+msgid "Order"
+msgstr "Order"
+
+#: src/views/Main/components/LiveStreamView.tsx:156
+msgid "Output (delayed)"
+msgstr "Output (delayed)"
+
+#: src/views/Admin/index.tsx:73
+msgid "Overview"
+msgstr "Overview"
+
+#: src/views/Admin/Storage.tsx:257
+#: src/views/Admin/Storage.tsx:412
+msgid "Owner"
+msgstr "Owner"
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:457
+#: src/views/Main/components/LiveAnalyticsView.tsx:728
+msgid "Packet loss"
+msgstr "Packet loss"
+
+#: src/views/Billing/index.tsx:31
+msgid "Paid"
+msgstr "Paid"
+
+#: src/views/Billing/index.tsx:409
+msgid "Pass"
+msgstr "Pass"
+
+#: src/views/Admin/BreadPlay.tsx:148
+#: src/views/Admin/Users.tsx:208
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:183
+msgid "Pass granted."
+msgstr "Pass granted."
+
+#: src/views/Admin/BreadPlay.tsx:158
+#: src/views/Admin/Users.tsx:221
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:193
+msgid "Pass revoked."
+msgstr "Pass revoked."
+
+#: src/views/Admin/BreadPlay.tsx:280
+#: src/views/Admin/Users.tsx:336
+#: src/views/Billing/PassesSection.tsx:33
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:337
+msgid "Passes"
+msgstr "Passes"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:254
+#: src/views/Main/components/LiveSourcePanel.tsx:308
+msgid "Passphrase"
+msgstr "Passphrase"
+
+#: src/views/Destinations/Services/SRT.tsx:39
+msgid "Passphrase (optional)"
+msgstr "Passphrase (optional)"
+
+#: src/misc/HLSPlayer.tsx:517
+msgid "Pause"
+msgstr "Pause"
+
+#. placeholder {0}: formatMoney('USD', cardPrice, i18n.locale)
+#: src/views/Billing/PricingTable.tsx:217
+msgid "Pay by card (sandbox) · {0}"
+msgstr "Pay by card (sandbox) · {0}"
+
+#: src/views/Billing/UsdtPaymentStep.tsx:81
+msgid "Pay with USDT"
+msgstr "Pay with USDT"
+
+#: src/views/Billing/UsdtPaymentStep.tsx:113
+msgid "Payment expires in"
+msgstr "Payment expires in"
+
+#: src/views/Billing/index.tsx:63
+#~ msgid "Payment failed. Please try again."
+#~ msgstr "Payment failed. Please try again."
+
+#: src/views/Billing/ExtraQuotaModal.tsx:130
+#: src/views/Billing/PlanUpgradeModal.tsx:213
+#~ msgid "Payment is not available. Please contact support."
+#~ msgstr "Payment is not available. Please contact support."
+
+#: src/views/Billing/UsdtPaymentStep.tsx:105
+msgid "Payment received."
+msgstr "Payment received."
+
+#: src/views/Billing/index.tsx:94
+msgid "Payment received. It can take a minute to show in your plan and invoices."
+msgstr "Payment received. It can take a minute to show in your plan and invoices."
+
+#: src/views/Admin/Payments.tsx:91
+msgid "Payment revoked."
+msgstr "Payment revoked."
+
+#: src/views/Billing/index.tsx:61
+#~ msgid "Payment successful. Your plan has been updated."
+#~ msgstr "Payment successful. Your plan has been updated."
+
+#: src/views/Admin/index.tsx:79
+#: src/views/Admin/Payments.tsx:103
+msgid "Payments"
+msgstr "Payments"
+
+#: src/views/Admin/Settings.tsx:60
+msgid "Payments - NOWPayments (USDT)"
+msgstr "Payments - NOWPayments (USDT)"
+
+#: src/views/Admin/Settings.tsx:55
+msgid "Payments - SePay"
+msgstr "Payments - SePay"
+
+#. placeholder {0}: viewers.peakConcurrent
+#. placeholder {1}: viewers.totalViewers
+#: src/views/Main/components/BreadPlayPanel.tsx:274
+msgid "Peak {0} concurrent · {1} viewers total"
+msgstr "Peak {0} concurrent · {1} viewers total"
+
+#: src/views/Billing/index.tsx:33
+msgid "Pending"
+msgstr "Pending"
+
+#: src/views/Main/components/ProjectMembersPanel.tsx:288
+msgid "Pending invites ({count})"
+msgstr "Pending invites ({count})"
+
+#: src/views/Analytics/index.tsx:144
+msgid "Per period"
+msgstr "Per period"
+
+#. placeholder {0}: new Date(user.period_start).toLocaleDateString(i18n.locale)
+#: src/views/Admin/BreadPlay.tsx:202
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:234
+msgid "Period from {0}"
+msgstr "Period from {0}"
+
+#. placeholder {0}: dp.name
+#: src/views/Admin/Dataplanes.tsx:303
+msgid "Permanently remove {0}? This cannot be undone."
+msgstr "Permanently remove {0}? This cannot be undone."
+
+#: src/components/Sidebar.tsx:200
+msgid "plan"
+msgstr "plan"
+
+#: src/views/Admin/AutoscalePools.tsx:136
+#: src/views/Admin/AutoscalePools.tsx:237
+#: src/views/Admin/BreadPlay.tsx:392
+#: src/views/Admin/Users.tsx:510
+#: src/views/Billing/index.tsx:374
+msgid "Plan"
+msgstr "Plan"
+
+#: src/views/Billing/index.tsx:135
+msgid "Plan auto-renew resumed"
+msgstr "Plan auto-renew resumed"
+
+#: src/views/Admin/Users.tsx:259
+msgid "Plan quota"
+msgstr "Plan quota"
+
+#: src/views/Billing/index.tsx:506
+msgid "Plan Status"
+msgstr "Plan Status"
+
+#: src/views/Admin/Users.tsx:199
+msgid "Plan updated."
+msgstr "Plan updated."
+
+#: src/views/Billing/index.tsx:116
+msgid "Plan will not renew"
+msgstr "Plan will not renew"
+
+#: src/views/Billing/index.tsx:454
+msgid "Plans and passes"
+msgstr "Plans and passes"
+
+#: src/views/Destinations/DestinationForm.tsx:142
+#~ msgid "Platform"
+#~ msgstr "Platform"
+
+#: src/views/Admin/Users.tsx:370
+msgid "Platform Role"
+msgstr "Platform Role"
+
+#: src/views/Destinations/DestinationForm.tsx:127
+#~ msgid "PLATFORMS"
+#~ msgstr "PLATFORMS"
+
+#: src/misc/HLSPlayer.tsx:517
+#: src/views/Billing/UsageByProject.tsx:46
+msgid "Play"
+msgstr "Play"
+
+#: src/views/Destinations/DestinationForm.tsx:175
+msgctxt "BreadPlay destination tab"
+msgid "Play"
+msgstr "Play"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:517
+msgid "Play an uploaded placeholder video on loop for the hold duration"
+msgstr "Play an uploaded placeholder video on loop for the hold duration"
+
+#: src/views/Main/components/SourcePanel.tsx:196
+msgid "Play on"
+msgstr "Play on"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:104
+msgid "Playlist name"
+msgstr "Playlist name"
+
+#: src/components/Layout.tsx:64
+#: src/views/Main/components/StreamSettingsModal.tsx:625
+#: src/views/Main/components/StreamSettingsModal.tsx:626
+#: src/views/Main/components/VodPickerMainView.tsx:175
+#: src/views/Main/components/VodPickerMainView.tsx:179
+#: src/views/Main/index.tsx:468
+msgid "Preview"
+msgstr "Preview"
+
+#: src/views/Main/components/LiveStreamView.tsx:190
+msgid "Preview not available"
+msgstr "Preview not available"
+
+#: src/views/Billing/ExtraQuotaModal.tsx:184
+msgid "Price"
+msgstr "Price"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:186
+#: src/views/Main/components/LiveSourcePanel.tsx:282
+msgid "Primary"
+msgstr "Primary"
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:217
+msgid "Primary Ingress"
+msgstr "Primary Ingress"
+
+#: src/views/Main/index.tsx:122
+msgid "Primary source lost, switched to backup"
+msgstr "Primary source lost, switched to backup"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:40
+#~ msgid "Private (signed links)"
+#~ msgstr "Private (signed links)"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:286
+msgid "Private signing key"
+msgstr "Private signing key"
+
+#: src/views/Projects/CreateProjectModal.tsx:96
+#~ msgid "Product"
+#~ msgstr "Product"
+
+#: src/views/Admin/Settings.tsx:126
+msgid "Production"
+msgstr "Production"
+
+#: src/views/Analytics/index.tsx:235
+#: src/views/Destinations/DestinationForm.tsx:228
+#: src/views/Destinations/DestinationForm.tsx:230
+#: src/views/Storage/index.tsx:396
+msgid "Project"
+msgstr "Project"
+
+#: src/views/Projects/index.tsx:74
+msgid "Project deleted"
+msgstr "Project deleted"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:817
+msgid "Project Members"
+msgstr "Project Members"
+
+#: src/views/Settings/DataPlanes/ShareDialog.tsx:120
+#~ msgid "Project members' stream media transits your host. You can see their content."
+#~ msgstr "Project members' stream media transits your host. You can see their content."
+
+#: src/views/Projects/CreateProjectModal.tsx:72
+msgid "Project name"
+msgstr "Project name"
+
+#: src/views/Projects/index.tsx:93
+msgid "Project renamed"
+msgstr "Project renamed"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:324
+#: src/views/Main/components/TopBar.tsx:138
+msgid "Project settings"
+msgstr "Project settings"
+
+#: src/components/Layout.tsx:25
+#: src/components/Sidebar.tsx:30
+#: src/views/Destinations/DestinationForm.tsx:174
+#: src/views/Projects/index.tsx:107
+msgid "Projects"
+msgstr "Projects"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:886
+#~ msgid "Protocol"
+#~ msgstr "Protocol"
+
+#: src/views/Destinations/DestinationForm.tsx:128
+#~ msgid "PROTOCOLS"
+#~ msgstr "PROTOCOLS"
+
+#: src/views/Admin/AutoscalePools.tsx:135
+#: src/views/Admin/AutoscalePools.tsx:228
+#: src/views/Admin/Payments.tsx:125
+msgid "Provider"
+msgstr "Provider"
+
+#: src/views/Admin/AutoscalePools.tsx:236
+msgid "Provider region"
+msgstr "Provider region"
+
+#: src/views/Admin/Dataplanes.tsx:628
+msgid "Provision"
+msgstr "Provision"
+
+#: src/views/Admin/Dataplanes.tsx:406
+#: src/views/Admin/Dataplanes.tsx:595
+msgid "Provision server"
+msgstr "Provision server"
+
+#: src/views/Admin/Dataplanes.tsx:351
+msgid "Provisioning started. The server appears here when it boots."
+msgstr "Provisioning started. The server appears here when it boots."
+
+#: src/views/Main/components/BreadPlayPanel.tsx:38
+msgid "Public"
+msgstr "Public"
+
+#: src/views/Settings/DataPlanes/CreateForm.tsx:105
+#~ msgid "Public hostname"
+#~ msgstr "Public hostname"
+
+#: src/views/Admin/AddDataplaneModal.tsx:366
+msgid "Public Hostname"
+msgstr "Public Hostname"
+
+#: src/views/Admin/Settings.tsx:41
+msgid "Public URLs and proxy settings"
+msgstr "Public URLs and proxy settings"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:361
+#: src/views/Main/components/StreamSettingsModal.tsx:696
+msgid "Pull links"
+msgstr "Pull links"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:863
+#~ msgid "Push the same stream to a second server for disconnect protection. Add this as a secondary output in your encoder. It shares your stream key."
+#~ msgstr "Push the same stream to a second server for disconnect protection. Add this as a secondary output in your encoder. It shares your stream key."
+
+#: src/views/Admin/AddDataplaneModal.tsx:225
+#: src/views/Admin/Dataplanes.tsx:729
+msgid "Quick Start (Docker)"
+msgstr "Quick Start (Docker)"
+
+#: src/views/Admin/Users.tsx:512
+#: src/views/Analytics/index.tsx:211
+msgid "Quota"
+msgstr "Quota"
+
+#: src/views/Admin/Users.tsx:202
+msgid "Quota granted."
+msgstr "Quota granted."
+
+#: src/views/Admin/Users.tsx:199
+#~ msgid "Quota Usage"
+#~ msgstr "Quota Usage"
+
+#: src/views/Admin/Dataplanes.tsx:332
+msgid "Re-enroll"
+msgstr "Re-enroll"
+
+#: src/views/Admin/Dataplanes.tsx:568
+msgid "Re-enroll (new token)"
+msgstr "Re-enroll (new token)"
+
+#. placeholder {0}: menuDataplane.name
+#: src/views/Admin/Dataplanes.tsx:329
+msgid "Re-enroll {0}?"
+msgstr "Re-enroll {0}?"
+
+#: src/views/Admin/BreadPlay.tsx:208
+#: src/views/Admin/Users.tsx:274
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:240
+msgid "Reason (required, audited)"
+msgstr "Reason (required, audited)"
+
+#: src/views/Admin/Dataplanes.tsx:309
+msgid "Reason (required)"
+msgstr "Reason (required)"
+
+#: src/views/Admin/Overview.tsx:144
+msgid "Recent Activity"
+msgstr "Recent Activity"
+
+#: src/views/Admin/Payments.tsx:106
+msgid "Recent orders. Revoking a paid order refunds it and takes back the plan or quota it bought."
+msgstr "Recent orders. Revoking a paid order refunds it and takes back the plan or quota it bought."
+
+#: src/views/Billing/PricingTable.tsx:170
+msgid "Recommended"
+msgstr "Recommended"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:337
+msgid "Recommended settings: H.264 video, AAC audio, 4500 Kbps max bitrate"
+msgstr "Recommended settings: H.264 video, AAC audio, 4500 Kbps max bitrate"
+
+#: src/views/Main/components/TopBar.tsx:222
+msgid "Record"
+msgstr "Record"
+
+#: src/views/Admin/Overview.tsx:115
+msgid "Recorders Active"
+msgstr "Recorders Active"
+
+#: src/views/Storage/index.tsx:188
+msgid "recording"
+msgstr "recording"
+
+#: src/views/Analytics/index.tsx:498
+#: src/views/Billing/PricingTable.tsx:190
+#: src/views/Main/components/TopBar.tsx:222
+#: src/views/Main/index.tsx:667
+msgid "Recording"
+msgstr "Recording"
+
+#: src/views/Storage/index.tsx:115
+msgid "Recording deleted"
+msgstr "Recording deleted"
+
+#: src/views/Admin/Storage.tsx:220
+msgid "Recording deleted."
+msgstr "Recording deleted."
+
+#: src/views/Admin/Overview.tsx:117
+msgid "recording now"
+msgstr "recording now"
+
+#: src/views/Main/index.tsx:402
+msgid "Recording started"
+msgstr "Recording started"
+
+#: src/views/Main/index.tsx:417
+msgid "Recording stopped"
+msgstr "Recording stopped"
+
+#: src/views/Storage/index.tsx:221
+msgid "Recordings"
+msgstr "Recordings"
+
+#: src/views/Admin/Storage.tsx:132
+#~ msgid "Recordings are stored directly on dataplanes"
+#~ msgstr "Recordings are stored directly on dataplanes"
+
+#: src/views/Admin/Storage.tsx:480
+msgid "Records"
+msgstr "Records"
+
+#: src/components/CopyField.tsx:74
+msgid "Refresh"
+msgstr "Refresh"
+
+#: src/views/Billing/index.tsx:37
+msgid "Refunded"
+msgstr "Refunded"
+
+#: src/views/Admin/AddDataplaneModal.tsx:333
+#: src/views/Admin/AutoscalePools.tsx:134
+#: src/views/Admin/AutoscalePools.tsx:212
+#: src/views/Admin/Dataplanes.tsx:602
+msgid "Region"
+msgstr "Region"
+
+#: src/views/Admin/AutoscalePools.tsx:151
+msgid "Region inactive"
+msgstr "Region inactive"
+
+#: src/views/Admin/index.tsx:77
+#: src/views/Admin/Regions.tsx:121
+msgid "Regions"
+msgstr "Regions"
+
+#: src/views/Admin/AutoscalePools.tsx:216
+msgid "Regions come from the Regions tab. Each region has at most one pool."
+msgstr "Regions come from the Regions tab. Each region has at most one pool."
+
+#: src/views/Settings/DataPlanes/index.tsx:78
+#: src/views/Settings/DataPlanes/index.tsx:120
+#~ msgid "Register a data plane"
+#~ msgstr "Register a data plane"
+
+#: src/views/Settings/index.tsx:149
+#~ msgid "Register and manage your own data planes. Paid users only."
+#~ msgstr "Register and manage your own data planes. Paid users only."
+
+#: src/views/Settings/DataPlanes/CreateForm.tsx:215
+#~ msgid "Register data plane"
+#~ msgstr "Register data plane"
+
+#: src/views/Admin/Dataplanes.tsx:308
+#: src/views/Admin/Dataplanes.tsx:574
+msgid "Remove"
+msgstr "Remove"
+
+#: src/views/Admin/Dataplanes.tsx:305
+msgid "Remove Data Plane"
+msgstr "Remove Data Plane"
+
+#: src/views/Main/components/ProjectMembersPanel.tsx:262
+#: src/views/Main/components/ProjectMembersPanel.tsx:266
+msgid "Remove member"
+msgstr "Remove member"
+
+#: src/views/Projects/index.tsx:352
+msgid "Rename"
+msgstr "Rename"
+
+#: src/views/Projects/index.tsx:86
+msgid "Rename project"
+msgstr "Rename project"
+
+#: src/views/Admin/BreadPlay.tsx:182
+#: src/views/Admin/BreadPlay.tsx:419
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:221
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:576
+msgid "renewal off"
+msgstr "renewal off"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:480
+msgid "Replay the last frame on all destinations for a set duration"
+msgstr "Replay the last frame on all destinations for a set duration"
+
+#: src/views/Destinations/Services/CustomRTMP.tsx:20
+#: src/views/Destinations/Services/CustomRTMP.tsx:34
+#: src/views/Destinations/Services/RtmpServiceForm.tsx:30
+msgid "Required"
+msgstr "Required"
+
+#: src/views/Admin/Regions.tsx:167
+msgid "Reserved region for user-managed data planes"
+msgstr "Reserved region for user-managed data planes"
+
+#: src/views/Admin/Dataplanes.tsx:168
+msgid "Resolution"
+msgstr "Resolution"
+
+#: src/views/Billing/index.tsx:128
+#: src/views/Billing/index.tsx:541
+msgid "Resume plan"
+msgstr "Resume plan"
+
+#: src/views/Billing/index.tsx:125
+msgid "Resume plan?"
+msgstr "Resume plan?"
+
+#: src/views/Storage/index.tsx:371
+msgid "Retention"
+msgstr "Retention"
+
+#: src/App.tsx:67
+#: src/App.tsx:87
+#: src/components/ui/PageState.tsx:36
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:475
+msgid "Retry"
+msgstr "Retry"
+
+#: src/views/Admin/Settings.tsx:199
+msgid "Revert"
+msgstr "Revert"
+
+#. placeholder {0}: formatKey(setting.key)
+#: src/views/Admin/Settings.tsx:196
+msgid "Revert \"{0}\" to environment default?"
+msgstr "Revert \"{0}\" to environment default?"
+
+#: src/views/Admin/Settings.tsx:263
+msgid "Revert to Env"
+msgstr "Revert to Env"
+
+#: src/views/Admin/BreadPlay.tsx:301
+#: src/views/Admin/Payments.tsx:84
+#: src/views/Admin/Payments.tsx:157
+#: src/views/Admin/Users.tsx:357
+#: src/views/Main/components/ManageInviteLinksModal.tsx:257
+#: src/views/Main/components/StreamSettingsModal.tsx:790
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:378
+msgid "Revoke"
+msgstr "Revoke"
+
+#: src/views/Admin/BreadPlay.tsx:155
+#: src/views/Admin/Users.tsx:215
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:190
+msgid "Revoke pass"
+msgstr "Revoke pass"
+
+#: src/views/Admin/BreadPlay.tsx:152
+#: src/views/Admin/Users.tsx:212
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:187
+msgid "Revoke the {label} pass?"
+msgstr "Revoke the {label} pass?"
+
+#: src/views/Admin/Payments.tsx:81
+msgid "Revoke this payment?"
+msgstr "Revoke this payment?"
+
+#: src/views/Billing/PassesSection.tsx:89
+msgid "revoked"
+msgstr "revoked"
+
+#: src/views/Admin/BreadPlay.tsx:298
+#: src/views/Admin/Users.tsx:354
+#: src/views/Main/components/ManageInviteLinksModal.tsx:101
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:370
+msgid "Revoked"
+msgstr "Revoked"
+
+#: src/views/Admin/Users.tsx:511
+#: src/views/Main/components/AddMemberModal.tsx:164
+#: src/views/Main/components/ManageInviteLinksModal.tsx:214
+#: src/views/Main/components/ProjectMembersPanel.tsx:216
+msgid "Role"
+msgstr "Role"
+
+#: src/views/Admin/Users.tsx:235
+msgid "Role updated."
+msgstr "Role updated."
+
+#: src/views/InviteClaim/index.tsx:126
+msgid "Role: {role}"
+msgstr "Role: {role}"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:296
+msgid "Rotate"
+msgstr "Rotate"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:117
+msgid "Rotate key"
+msgstr "Rotate key"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:78
+msgid "Rotate stream key? Active streams will be disconnected."
+msgstr "Rotate stream key? Active streams will be disconnected."
+
+#: src/views/Main/components/BreadPlayPanel.tsx:114
+msgid "Rotate the BreadPlay signing key?"
+msgstr "Rotate the BreadPlay signing key?"
+
+#: src/views/Settings/DataPlanes/CreateForm.tsx:119
+#~ msgid "RTMP port"
+#~ msgstr "RTMP port"
+
+#: src/views/Admin/AddDataplaneModal.tsx:381
+msgid "RTMP Port"
+msgstr "RTMP Port"
+
+#: src/views/Destinations/Services/CustomRTMP.tsx:12
+#: src/views/Destinations/Services/RtmpServiceForm.tsx:11
+msgid "RTMP URL"
+msgstr "RTMP URL"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:751
+#: src/views/Main/components/StreamSettingsModal.tsx:770
+msgid "RTMPS is unavailable on this server (no TLS configured)."
+msgstr "RTMPS is unavailable on this server (no TLS configured)."
+
+#: src/views/Admin/AddDataplaneModal.tsx:396
+msgid "RTMPS Port"
+msgstr "RTMPS Port"
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:496
+#: src/views/Main/components/LiveAnalyticsView.tsx:754
+msgid "RTT"
+msgstr "RTT"
+
+#. placeholder {0}: formatDate(dialog.resp.enroll_expires_at)
+#: src/views/Settings/DataPlanes/index.tsx:149
+#~ msgid "Run this command on your server. It expires at <0>{0}</0>."
+#~ msgstr "Run this command on your server. It expires at <0>{0}</0>."
+
+#: src/views/Admin/Settings.tsx:385
+msgid "Runtime configuration. Values set here override environment variables."
+msgstr "Runtime configuration. Values set here override environment variables."
+
+#: src/views/Admin/Settings.tsx:66
+msgid "S3-compatible object storage (Cloudflare R2, AWS S3, etc.)"
+msgstr "S3-compatible object storage (Cloudflare R2, AWS S3, etc.)"
+
+#: src/views/Main/components/ChannelsPanel.tsx:313
+msgid "Same server"
+msgstr "Same server"
+
+#: src/views/Admin/Settings.tsx:125
+msgid "Sandbox"
+msgstr "Sandbox"
+
+#: src/views/Admin/AutoscalePools.tsx:255
+#: src/views/Admin/Dataplanes.tsx:660
+#: src/views/Admin/Regions.tsx:268
+#: src/views/Admin/Settings.tsx:250
+#: src/views/Main/components/EditDestinationDialog.tsx:305
+msgid "Save"
+msgstr "Save"
+
+#: src/views/Admin/Dataplanes.tsx:685
+msgid "Save this URL - it will not be shown again!"
+msgstr "Save this URL - it will not be shown again!"
+
+#: src/views/Main/components/SchedulePlayoutDialog.tsx:230
+#: src/views/Main/components/SourcePanel.tsx:327
+msgid "Schedule"
+msgstr "Schedule"
+
+#: src/views/Main/components/SchedulePlayoutDialog.tsx:70
+msgid "Schedule VOD Playout"
+msgstr "Schedule VOD Playout"
+
+#: src/views/Admin/BreadPlay.tsx:364
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:484
+msgid "Search by email..."
+msgstr "Search by email..."
+
+#: src/views/Admin/Settings.tsx:216
+msgid "Secret"
+msgstr "Secret"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:18
+msgid "Segment length (s)"
+msgstr "Segment length (s)"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:95
+msgid "Segment name format (optional)"
+msgstr "Segment name format (optional)"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:27
+msgid "Segments in playlist"
+msgstr "Segments in playlist"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:319
+msgid "Select a backup server to see its ingest URL."
+msgstr "Select a backup server to see its ingest URL."
+
+#: src/views/Main/components/SourcePanel.tsx:188
+msgid "Select a file in the main view"
+msgstr "Select a file in the main view"
+
+#: src/views/Main/components/TransferOwnershipModal.tsx:107
+msgid "Select a member"
+msgstr "Select a member"
+
+#: src/views/Main/components/TransferOwnershipModal.tsx:92
+msgid "Select a member to transfer ownership to:"
+msgstr "Select a member to transfer ownership to:"
+
+#: src/views/Main/components/VodPickerMainView.tsx:102
+msgid "Select a VOD file"
+msgstr "Select a VOD file"
+
+#: src/views/Billing/PlanUpgradeModal.tsx:77
+msgid "Select Plan"
+msgstr "Select Plan"
+
+#: src/views/Admin/AddDataplaneModal.tsx:334
+msgid "Select region"
+msgstr "Select region"
+
+#: src/views/Main/components/SchedulePlayoutDialog.tsx:85
+msgid "Selected file"
+msgstr "Selected file"
+
+#: src/views/Billing/UsdtPaymentStep.tsx:89
+msgid "Send exactly the amount below — a different amount loses the funds too."
+msgstr "Send exactly the amount below — a different amount loses the funds too."
+
+#: src/views/Main/components/AddMemberModal.tsx:254
+msgid "Send Invite"
+msgstr "Send Invite"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:32
+#~ msgid "Sent as an Authorization: Bearer header, or inserted into the URL where the key placeholder appears."
+#~ msgstr "Sent as an Authorization: Bearer header, or inserted into the URL where the key placeholder appears."
+
+#: src/views/Admin/Settings.tsx:56
+msgid "SePay payment gateway credentials"
+msgstr "SePay payment gateway credentials"
+
+#: src/views/Destinations/DestinationForm.tsx:240
+#: src/views/Destinations/DestinationForm.tsx:242
+#: src/views/Main/components/LiveSourcePanel.tsx:221
+#: src/views/Main/components/LiveSourcePanel.tsx:275
+msgid "Server"
+msgstr "Server"
+
+#: src/views/Admin/AutoscalePools.tsx:98
+msgid "Servers already running in this region stay. No new servers will be created here."
+msgstr "Servers already running in this region stay. No new servers will be created here."
+
+#: src/views/Destinations/DestinationForm.tsx:172
+msgid "Services"
+msgstr "Services"
+
+#: src/views/Analytics/index.tsx:226
+msgid "Session History"
+msgstr "Session History"
+
+#: src/views/Billing/index.tsx:84
+#~ msgid "Set an amount and threshold above 0 GB to enable auto-reload."
+#~ msgstr "Set an amount and threshold above 0 GB to enable auto-reload."
+
+#: src/views/Admin/Dataplanes.tsx:571
+msgid "Set limits"
+msgstr "Set limits"
+
+#: src/views/Admin/Settings.tsx:357
+msgid "Setting {key} reverted to environment default"
+msgstr "Setting {key} reverted to environment default"
+
+#: src/views/Admin/Settings.tsx:340
+msgid "Setting {key} updated successfully"
+msgstr "Setting {key} updated successfully"
+
+#: src/components/Layout.tsx:29
+#: src/components/Layout.tsx:59
+#: src/components/Sidebar.tsx:43
+#: src/misc/BottomNav.tsx:28
+#: src/views/Admin/index.tsx:80
+#: src/views/Admin/Settings.tsx:382
+#: src/views/Settings/index.tsx:38
+msgid "Settings"
+msgstr "Settings"
+
+#: src/views/Settings/DataPlanes/DataPlaneCard.tsx:59
+#~ msgid "Share"
+#~ msgstr "Share"
+
+#: src/views/Settings/DataPlanes/ShareDialog.tsx:115
+#~ msgid "Share data plane with projects"
+#~ msgstr "Share data plane with projects"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:225
+msgid "Share link"
+msgstr "Share link"
+
+#: src/components/CopyField.tsx:69
+msgid "Show"
+msgstr "Show"
+
+#: src/views/Main/components/EditDestinationDialog.tsx:200
+msgid "Show passphrase"
+msgstr "Show passphrase"
+
+#: src/views/Destinations/Services/YouTubeHLS.tsx:29
+#: src/views/Main/components/EditDestinationDialog.tsx:245
+msgid "Show stream key"
+msgstr "Show stream key"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:79
+msgid "Show token"
+msgstr "Show token"
+
+#: src/views/InviteClaim/index.tsx:136
+msgid "Sign In"
+msgstr "Sign In"
+
+#: src/views/InviteClaim/index.tsx:129
+msgid "Sign in to accept this invitation."
+msgstr "Sign in to accept this invitation."
+
+#: src/components/Sidebar.tsx:238
+#: src/views/Settings/index.tsx:112
+msgid "Sign out"
+msgstr "Sign out"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:289
+msgid "Sign viewer tokens from your server, or use the dashboard link above."
+msgstr "Sign viewer tokens from your server, or use the dashboard link above."
+
+#: src/views/Main/components/BreadPlayPanel.tsx:123
+msgid "Signing key rotated"
+msgstr "Signing key rotated"
+
+#: src/views/Admin/Storage.tsx:259
+#: src/views/Admin/Storage.tsx:415
+#: src/views/Storage/index.tsx:282
+#: src/views/Storage/index.tsx:397
+msgid "Size"
+msgstr "Size"
+
+#: src/components/ui/PageState.tsx:29
+msgid "Something went wrong"
+msgstr "Something went wrong"
+
+#: src/views/Main/components/SourcePanel.tsx:126
+msgid "Source"
+msgstr "Source"
+
+#: src/views/Destinations/Services/SRT.tsx:54
+msgid "SRT buffer for recovering lost packets. Default 200ms; raise for lossy/remote networks."
+msgstr "SRT buffer for recovering lost packets. Default 200ms; raise for lossy/remote networks."
+
+#: src/views/Billing/PricingTable.tsx:189
+msgid "SRT ingest"
+msgstr "SRT ingest"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:154
+msgid "SRT ingest isn't available on your plan"
+msgstr "SRT ingest isn't available on your plan"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:157
+msgid "SRT input is included on Standard and higher. Upgrade to push your stream over SRT."
+msgstr "SRT input is included on Standard and higher. Upgrade to push your stream over SRT."
+
+#: src/views/Settings/DataPlanes/CreateForm.tsx:130
+#~ msgid "SRT port"
+#~ msgstr "SRT port"
+
+#: src/views/Admin/AddDataplaneModal.tsx:411
+msgid "SRT Port"
+msgstr "SRT Port"
+
+#: src/views/Destinations/Services/SRT.tsx:22
+msgid "SRT URL"
+msgstr "SRT URL"
+
+#: src/views/Destinations/DestinationForm.tsx:131
+#: src/views/Destinations/Services/SRT.tsx:29
+msgid "SRT URL must include a port, e.g. srt://example.com:6000"
+msgstr "SRT URL must include a port, e.g. srt://example.com:6000"
+
+#: src/views/Admin/BreadPlay.tsx:291
+#: src/views/Admin/Users.tsx:347
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:363
+msgid "staff grant"
+msgstr "staff grant"
+
+#: src/views/Admin/Storage.tsx:107
+msgid "Stale"
+msgstr "Stale"
+
+#: src/views/Main/components/TopBar.tsx:176
+#: src/views/Main/components/TopBar.tsx:181
+msgid "Start recording"
+msgstr "Start recording"
+
+#: src/views/Main/components/SchedulePlayoutDialog.tsx:109
+msgid "Start time"
+msgstr "Start time"
+
+#: src/views/Analytics/index.tsx:235
+msgid "Start Time"
+msgstr "Start Time"
+
+#: src/views/Admin/Storage.tsx:260
+msgid "Started"
+msgstr "Started"
+
+#: src/views/Admin/BreadPlay.tsx:277
+#: src/views/Admin/Users.tsx:333
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:332
+msgid "Starts now. No payment order is created."
+msgstr "Starts now. No payment order is created."
+
+#: src/views/Admin/Dataplanes.tsx:431
+#: src/views/Admin/Payments.tsx:128
+#: src/views/Admin/Regions.tsx:136
+#: src/views/Admin/Storage.tsx:258
+#: src/views/Admin/Storage.tsx:413
+#: src/views/Admin/Users.tsx:513
+#: src/views/Billing/index.tsx:481
+#: src/views/Projects/index.tsx:211
+#: src/views/Storage/index.tsx:282
+#: src/views/Storage/index.tsx:400
+msgid "Status"
+msgstr "Status"
+
+#: src/views/Admin/Storage.tsx:301
+msgid "Still being recorded — wait for it to finish"
+msgstr "Still being recorded — wait for it to finish"
+
+#: src/views/Main/components/LiveStreamView.tsx:85
+msgid "Stop now"
+msgstr "Stop now"
+
+#: src/views/Main/components/LiveStreamView.tsx:221
+msgid "Stop now and discard the rest"
+msgstr "Stop now and discard the rest"
+
+#: src/views/Main/components/TopBar.tsx:176
+#: src/views/Main/components/TopBar.tsx:181
+msgid "Stop recording"
+msgstr "Stop recording"
+
+#: src/views/Main/components/LiveStreamView.tsx:82
+msgid "Stop the delayed stream now?"
+msgstr "Stop the delayed stream now?"
+
+#: src/views/Main/components/SourcePanel.tsx:281
+msgid "Stop VOD"
+msgstr "Stop VOD"
+
+#: src/views/Storage/index.tsx:189
+msgid "stopping"
+msgstr "stopping"
+
+#: src/views/Main/index.tsx:363
+msgid "Stopping VOD playout…"
+msgstr "Stopping VOD playout…"
+
+#: src/components/Layout.tsx:27
+#: src/components/Sidebar.tsx:31
+#: src/misc/BottomNav.tsx:25
+#: src/views/Admin/index.tsx:78
+#: src/views/Admin/Storage.tsx:487
+#: src/views/Storage/index.tsx:202
+msgid "Storage"
+msgstr "Storage"
+
+#: src/views/Admin/Settings.tsx:65
+msgid "Storage - S3 Compatible"
+msgstr "Storage - S3 Compatible"
+
+#: src/views/Storage/index.tsx:367
+msgid "Storage Used"
+msgstr "Storage Used"
+
+#: src/views/Billing/UsageByProject.tsx:46
+msgid "Stream"
+msgstr "Stream"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:372
+#: src/views/Main/components/StreamSettingsModal.tsx:379
+msgid "Stream delay"
+msgstr "Stream delay"
+
+#: src/views/Main/index.tsx:119
+msgid "Stream ended"
+msgstr "Stream ended"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:241
+#: src/views/Main/components/LiveSourcePanel.tsx:297
+msgid "Stream ID"
+msgstr "Stream ID"
+
+#: src/views/Destinations/Services/SRT.tsx:32
+msgid "Stream ID (optional)"
+msgstr "Stream ID (optional)"
+
+#: src/views/Destinations/Services/YouTubeHLS.tsx:19
+#: src/views/Main/components/LiveSourcePanel.tsx:242
+#: src/views/Main/components/LiveSourcePanel.tsx:298
+msgid "Stream key"
+msgstr "Stream key"
+
+#: src/views/Admin/Dataplanes.tsx:167
+#: src/views/Destinations/Services/CustomRTMP.tsx:27
+#: src/views/Destinations/Services/RtmpServiceForm.tsx:23
+msgid "Stream Key"
+msgstr "Stream Key"
+
+#: src/views/Analytics/index.tsx:159
+msgid "Stream Sessions"
+msgstr "Stream Sessions"
+
+#: src/views/Analytics/index.tsx:170
+msgid "Stream sessions from the selected period will appear here."
+msgstr "Stream sessions from the selected period will appear here."
+
+#: src/views/Main/components/StreamSettingsModal.tsx:340
+#~ msgid "Stream Settings"
+#~ msgstr "Stream Settings"
+
+#: src/views/Projects/index.tsx:211
+msgid "Stream title"
+msgstr "Stream title"
+
+#: src/views/Projects/CreateProjectModal.tsx:100
+#~ msgid "Stream to destinations"
+#~ msgstr "Stream to destinations"
+
+#: src/views/Main/index.tsx:115
+msgid "Stream went live"
+msgstr "Stream went live"
+
+#: src/views/Admin/Dataplanes.tsx:433
+msgid "Streams"
+msgstr "Streams"
+
+#: src/components/Layout.tsx:50
+#: src/components/Sidebar.tsx:122
+#: src/views/Mobile/components/MDrawer.tsx:110
+msgid "Switch product"
+msgstr "Switch product"
+
+#: src/views/Main/components/ChannelsPanel.tsx:84
+msgid "Target project is already live"
+msgstr "Target project is already live"
+
+#: src/views/Storage/index.tsx:146
+#: src/views/Storage/index.tsx:162
+msgid "TB"
+msgstr "TB"
+
+#: src/views/Settings/index.tsx:39
+#~ msgid "That username is already taken."
+#~ msgstr "That username is already taken."
+
+#: src/views/Admin/BreadPlay.tsx:128
+#: src/views/Admin/Users.tsx:193
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:162
+msgid "The change was not saved."
+msgstr "The change was not saved."
+
+#: src/views/Admin/BreadPlay.tsx:153
+#: src/views/Admin/Users.tsx:213
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:188
+msgid "The pass ends now. Its unused hours and extra channels stop counting immediately."
+msgstr "The pass ends now. Its unused hours and extra channels stop counting immediately."
+
+#: src/views/Billing/index.tsx:96
+msgid "The payment was not completed."
+msgstr "The payment was not completed."
+
+#: src/views/Settings/DataPlanes/CreateForm.tsx:112
+#~ msgid "The publicly reachable hostname or IP address of your data plane."
+#~ msgstr "The publicly reachable hostname or IP address of your data plane."
+
+#: src/views/Main/components/LiveStreamView.tsx:83
+msgid "The rest of the held footage is discarded and the stream ends."
+msgstr "The rest of the held footage is discarded and the stream ends."
+
+#: src/views/Main/index.tsx:314
+msgid "The stream will stop forwarding to this destination immediately."
+msgstr "The stream will stop forwarding to this destination immediately."
+
+#: src/views/Admin/Payments.tsx:82
+msgid "The user loses the plan or quota it bought."
+msgstr "The user loses the plan or quota it bought."
+
+#: src/views/Storage/index.tsx:77
+msgid "This cannot be undone."
+msgstr "This cannot be undone."
+
+#: src/views/Admin/Settings.tsx:197
+msgid "This clears the database override and restores the value from the environment variable. It cannot be undone."
+msgstr "This clears the database override and restores the value from the environment variable. It cannot be undone."
+
+#. placeholder {0}: dp.name
+#: src/views/Admin/Dataplanes.tsx:302
+msgid "This data plane is currently online. Removing it will disrupt any active streams. Permanently remove {0}? This cannot be undone."
+msgstr "This data plane is currently online. Removing it will disrupt any active streams. Permanently remove {0}? This cannot be undone."
+
+#: src/views/InviteClaim/index.tsx:33
+msgid "This invitation link is invalid or has expired."
+msgstr "This invitation link is invalid or has expired."
+
+#: src/views/Main/components/StreamSettingsModal.tsx:772
+msgid "This link carries no video while the stream is {codecLabel} - use SRT."
+msgstr "This link carries no video while the stream is {codecLabel} - use SRT."
+
+#: src/views/Destinations/DestinationForm.tsx:60
+#: src/views/Main/components/ChannelsPanel.tsx:85
+msgid "This link would create a loop"
+msgstr "This link would create a loop"
+
+#: src/views/Billing/UsdtPaymentStep.tsx:109
+msgid "This payment did not go through. If you already sent USDT, do not send it again."
+msgstr "This payment did not go through. If you already sent USDT, do not send it again."
+
+#. placeholder {0}: formatBytes(rec.size_bytes)
+#. placeholder {0}: formatBytes(vod.size_bytes)
+#: src/views/Admin/Storage.tsx:206
+#: src/views/Admin/Storage.tsx:361
+msgid "This permanently removes {0} belonging to {owner} and cannot be undone. Give a reason for the audit log."
+msgstr "This permanently removes {0} belonging to {owner} and cannot be undone. Give a reason for the audit log."
+
+#: src/views/Projects/index.tsx:68
+msgid "This permanently removes the project, its stream keys, and all destinations. This cannot be undone."
+msgstr "This permanently removes the project, its stream keys, and all destinations. This cannot be undone."
+
+#: src/views/Storage/index.tsx:104
+msgid "This permanently removes the video file from storage. This cannot be undone."
+msgstr "This permanently removes the video file from storage. This cannot be undone."
+
+#: src/views/Storage/index.tsx:121
+msgid "This recording is still in progress and can't be deleted yet."
+msgstr "This recording is still in progress and can't be deleted yet."
+
+#: src/views/Admin/Regions.tsx:100
+msgid "This region will be permanently removed. This cannot be undone."
+msgstr "This region will be permanently removed. This cannot be undone."
+
+#: src/views/Admin/Dataplanes.tsx:330
+msgid "This will invalidate the existing enrollment token and issue a new one. The data plane must be restarted with the new URL."
+msgstr "This will invalidate the existing enrollment token and issue a new one. The data plane must be restarted with the new URL."
+
+#: src/views/Billing/index.tsx:395
+#~ msgid "Threshold (GB)"
+#~ msgstr "Threshold (GB)"
+
+#: src/views/Billing/UsdtPaymentStep.tsx:117
+msgid "Time is up. If you already sent it, it will still be credited — check Invoices."
+msgstr "Time is up. If you already sent it, it will still be credited — check Invoices."
+
+#: src/views/Billing/UsdtPaymentStep.tsx:103
+#~ msgid "Time is up. If you already sent the payment, keep this page open — it will update. Otherwise go back and start again."
+#~ msgstr "Time is up. If you already sent the payment, keep this page open — it will update. Otherwise go back and start again."
+
+#: src/views/Main/components/SourcePanel.tsx:224
+msgid "Timed"
+msgstr "Timed"
+
+#: src/views/Main/components/ChannelsPanel.tsx:196
+msgid "Toggle all"
+msgstr "Toggle all"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:69
+msgid "Token (optional)"
+msgstr "Token (optional)"
+
+#: src/views/Admin/Settings.tsx:51
+msgid "Token lifetimes and expiration"
+msgstr "Token lifetimes and expiration"
+
+#: src/views/Admin/Settings.tsx:50
+msgid "Tokens"
+msgstr "Tokens"
+
+#: src/views/Main/components/AddMemberModal.tsx:94
+msgid "Too many attempts. Please try again later."
+msgstr "Too many attempts. Please try again later."
+
+#: src/views/Analytics/index.tsx:158
+msgid "Total Egress"
+msgstr "Total Egress"
+
+#: src/views/Analytics/index.tsx:157
+msgid "Total Ingress"
+msgstr "Total Ingress"
+
+#: src/views/Storage/index.tsx:365
+msgid "Total Recordings"
+msgstr "Total Recordings"
+
+#: src/views/Admin/Overview.tsx:127
+msgid "Total Storage"
+msgstr "Total Storage"
+
+#: src/views/Admin/Overview.tsx:98
+msgid "Total Users"
+msgstr "Total Users"
+
+#: src/views/Billing/index.tsx:416
+msgid "Traffic between projects on the same server never leaves it, so it is not billed."
+msgstr "Traffic between projects on the same server never leaves it, so it is not billed."
+
+#: src/views/Admin/AutoscalePools.tsx:139
+msgid "Transfer (GB)"
+msgstr "Transfer (GB)"
+
+#: src/views/Main/components/ProjectMembersPanel.tsx:201
+msgid "Transfer ownership"
+msgstr "Transfer ownership"
+
+#: src/views/Main/components/TransferOwnershipModal.tsx:75
+#: src/views/Main/components/TransferOwnershipModal.tsx:129
+msgid "Transfer Ownership"
+msgstr "Transfer Ownership"
+
+#: src/views/Main/components/TransferOwnershipModal.tsx:85
+msgid "Transfer ownership of \"{projectName}\""
+msgstr "Transfer ownership of \"{projectName}\""
+
+#: src/views/Main/components/TransferOwnershipModal.tsx:88
+msgid "Transferring ownership is irreversible. The new owner will have full control over this project."
+msgstr "Transferring ownership is irreversible. The new owner will have full control over this project."
+
+#: src/views/Billing/UsdtPaymentStep.tsx:94
+msgid "TRC20 address"
+msgstr "TRC20 address"
+
+#: src/views/Main/components/AddMemberModal.tsx:212
+msgid "Type at least 2 characters"
+msgstr "Type at least 2 characters"
+
+#: src/views/Analytics/index.tsx:475
+msgid "Unknown"
+msgstr "Unknown"
+
+#: src/views/Storage/index.tsx:161
+msgid "Unlimited"
+msgstr "Unlimited"
+
+#: src/views/Billing/PricingTable.tsx:43
+msgid "Unlimited length"
+msgstr "Unlimited length"
+
+#. placeholder {0}: new Date(row.pass_ends_at).toLocaleString(i18n.locale)
+#. placeholder {0}: new Date(user.plan_expires_at).toLocaleDateString(i18n.locale)
+#. placeholder {0}: until(p.ends_at)
+#: src/views/Admin/BreadPlay.tsx:181
+#: src/views/Admin/BreadPlay.tsx:428
+#: src/views/Billing/PassesSection.tsx:77
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:219
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:591
+msgid "until {0}"
+msgstr "until {0}"
+
+#: src/views/Admin/BreadPlay.tsx:237
+#: src/views/Admin/Users.tsx:293
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:279
+msgid "Update Plan"
+msgstr "Update Plan"
+
+#: src/views/Admin/Users.tsx:380
+msgid "Update Role"
+msgstr "Update Role"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:164
+msgid "Upgrade plan"
+msgstr "Upgrade plan"
+
+#. placeholder {0}: dp.upgrade_target
+#: src/views/Admin/Dataplanes.tsx:492
+msgid "Upgrade to {0} failed"
+msgstr "Upgrade to {0} failed"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:535
+msgid "Upgrade to Starter+ to unlock"
+msgstr "Upgrade to Starter+ to unlock"
+
+#. placeholder {0}: dp.upgrade_target
+#: src/views/Admin/Dataplanes.tsx:487
+msgid "Upgrading to {0}"
+msgstr "Upgrading to {0}"
+
+#: src/views/Main/components/VodPickerMainView.tsx:234
+msgid "Upload a new file to Storage"
+msgstr "Upload a new file to Storage"
+
+#: src/views/Storage/index.tsx:272
+msgid "Upload a video to use it for scheduled or instant playout."
+msgstr "Upload a video to use it for scheduled or instant playout."
+
+#: src/views/Main/components/StreamSettingsModal.tsx:270
+msgid "Upload failed. Please try again."
+msgstr "Upload failed. Please try again."
+
+#: src/views/Main/components/StreamSettingsModal.tsx:657
+msgid "Upload fallback video (MP4, max {maxFallbackMB} MB)"
+msgstr "Upload fallback video (MP4, max {maxFallbackMB} MB)"
+
+#: src/views/Destinations/Services/HLSUpload.tsx:61
+msgid "Upload URL"
+msgstr "Upload URL"
+
+#: src/views/Destinations/DestinationForm.tsx:137
+#: src/views/Main/components/EditDestinationDialog.tsx:84
+msgid "Upload URL must start with https://"
+msgstr "Upload URL must start with https://"
+
+#: src/views/Main/components/VodPickerMainView.tsx:234
+msgid "Uploading..."
+msgstr "Uploading..."
+
+#: src/views/Storage/index.tsx:259
+msgid "Uploading… {uploadPct}%"
+msgstr "Uploading… {uploadPct}%"
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:705
+msgid "Uptime"
+msgstr "Uptime"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:232
+#: src/views/Main/components/LiveSourcePanel.tsx:289
+msgid "URL"
+msgstr "URL"
+
+#: src/views/Billing/UsageByProject.tsx:27
+msgid "Usage by project"
+msgstr "Usage by project"
+
+#: src/views/Billing/CurrencySwitch.tsx:15
+msgid "USDT"
+msgstr "USDT"
+
+#: src/views/Billing/PaymentMethodStep.tsx:20
+#~ msgid "USDT (crypto)"
+#~ msgstr "USDT (crypto)"
+
+#: src/views/Main/components/LiveSourcePanel.tsx:91
+msgid "Use these settings to connect your streaming software (OBS, vMix, etc.)"
+msgstr "Use these settings to connect your streaming software (OBS, vMix, etc.)"
+
+#: src/views/Billing/index.tsx:250
+#: src/views/Storage/index.tsx:205
+msgid "used"
+msgstr "used"
+
+#: src/views/Admin/BreadPlay.tsx:190
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:228
+msgid "Used"
+msgstr "Used"
+
+#: src/views/Admin/BreadPlay.tsx:391
+#: src/views/Admin/Payments.tsx:124
+#: src/views/Admin/Users.tsx:509
+msgid "User"
+msgstr "User"
+
+#: src/views/Main/components/AddMemberModal.tsx:180
+#~ msgid "User ID (UUID)"
+#~ msgstr "User ID (UUID)"
+
+#: src/views/Main/components/AddMemberModal.tsx:227
+msgid "Username"
+msgstr "Username"
+
+#: src/views/Settings/index.tsx:40
+#~ msgid "Username must be 3-30 characters: letters, numbers or _."
+#~ msgstr "Username must be 3-30 characters: letters, numbers or _."
+
+#: src/views/Settings/index.tsx:33
+#~ msgid "Username saved."
+#~ msgstr "Username saved."
+
+#: src/views/Admin/index.tsx:74
+msgid "Users"
+msgstr "Users"
+
+#: src/views/Admin/Dataplanes.tsx:432
+msgid "Version"
+msgstr "Version"
+
+#: src/views/Main/components/ChannelsPanel.tsx:313
+msgid "Via network"
+msgstr "Via network"
+
+#: src/views/Storage/index.tsx:85
+msgid "Video deleted"
+msgstr "Video deleted"
+
+#: src/views/Admin/BreadPlay.tsx:440
+#: src/views/Admin/Users.tsx:553
+msgid "View"
+msgstr "View"
+
+#: src/components/PendingInvitationsBell.tsx:283
+msgid "View all projects"
+msgstr "View all projects"
+
+#: src/views/Main/components/LiveAnalyticsView.tsx:582
+msgid "Viewer Health"
+msgstr "Viewer Health"
+
+#: src/views/Main/components/BreadPlayPanel.tsx:252
+msgid "Viewer link"
+msgstr "Viewer link"
+
+#: src/views/Analytics/index.tsx:467
+#: src/views/Main/components/ViewersPanel.tsx:23
+msgid "Viewers"
+msgstr "Viewers"
+
+#: src/views/Admin/Storage.tsx:375
+msgid "VOD deleted."
+msgstr "VOD deleted."
+
+#: src/views/Storage/index.tsx:228
+msgid "VOD files are loop sources you can use across projects."
+msgstr "VOD files are loop sources you can use across projects."
+
+#: src/views/Main/index.tsx:378
+msgid "VOD playout scheduled"
+msgstr "VOD playout scheduled"
+
+#: src/views/Main/index.tsx:352
+msgid "VOD playout started"
+msgstr "VOD playout started"
+
+#: src/views/Admin/Storage.tsx:481
+#: src/views/Storage/index.tsx:220
+msgid "VODs"
+msgstr "VODs"
+
+#: src/views/Admin/Overview.tsx:121
+msgid "VODs Ready"
+msgstr "VODs Ready"
+
+#. placeholder {0}: Math.round(volume * 100)
+#: src/misc/HLSPlayer.tsx:540
+msgid "Volume {0}%"
+msgstr "Volume {0}%"
+
+#. placeholder {0}: Math.round(volume * 100)
+#: src/misc/HLSPlayer.tsx:541
+msgid "Volume {0}% - scroll to adjust"
+msgstr "Volume {0}% - scroll to adjust"
+
+#: src/views/Admin/AutoscalePools.tsx:238
+msgid "Vultr OS id, e.g. 1743"
+msgstr "Vultr OS id, e.g. 1743"
+
+#: src/views/Admin/AutoscalePools.tsx:236
+msgid "Vultr region code, e.g. sgp"
+msgstr "Vultr region code, e.g. sgp"
+
+#: src/views/Main/components/StreamSettingsModal.tsx:803
+msgid "Waiting for ingress…"
+msgstr "Waiting for ingress…"
+
+#: src/views/Main/components/SourcePanel.tsx:87
+msgid "Waiting for source…"
+msgstr "Waiting for source…"
+
+#: src/views/Billing/UsdtPaymentStep.tsx:111
+#~ msgid "Waiting for the payment to confirm stopped. Start again if you have not paid."
+#~ msgstr "Waiting for the payment to confirm stopped. Start again if you have not paid."
+
+#. placeholder {0}: dp.upgrade_target
+#: src/views/Admin/Dataplanes.tsx:482
+msgid "Waiting to upgrade to {0}"
+msgstr "Waiting to upgrade to {0}"
+
+#: src/views/Projects/CreateProjectModal.tsx:101
+#~ msgid "Watch page for an audience"
+#~ msgstr "Watch page for an audience"
+
+#: src/views/Billing/PassesSection.tsx:25
+msgid "week"
+msgstr "week"
+
+#: src/views/Admin/BreadPlay.tsx:269
+#: src/views/Admin/Users.tsx:325
+#: src/views/Billing/PricingTable.tsx:30
+#: src/views/Mobile/admin/pages/MPageBreadPlay.tsx:323
+msgid "Week"
+msgstr "Week"
+
+#: src/views/Billing/index.tsx:136
+#~ msgid "Week pass · until {untilDateTime}"
+#~ msgstr "Week pass · until {untilDateTime}"
+
+#: src/views/Billing/PricingTable.tsx:189
+msgid "Yes"
+msgstr "Yes"
+
+#: src/views/InviteClaim/index.tsx:102
+msgid "You are already a member of {projectName}."
+msgstr "You are already a member of {projectName}."
+
+#: src/views/Admin/Users.tsx:230
+msgid "You are not permitted to make this change."
+msgstr "You are not permitted to make this change."
+
+#: src/views/Destinations/DestinationForm.tsx:61
+#: src/views/Main/components/ChannelsPanel.tsx:86
+msgid "You no longer manage the target project"
+msgstr "You no longer manage the target project"
+
+#: src/views/InviteClaim/index.tsx:155
+msgid "You will have {role} access to this project."
+msgstr "You will have {role} access to this project."
+
+#: src/views/Main/components/LeaveProjectDialog.tsx:62
+msgid "You will lose access to this project and all its resources."
+msgstr "You will lose access to this project and all its resources."
+
+#: src/views/Projects/CreateProjectModal.tsx:41
+#~ msgid "You've reached the channel limit for your BreadPlay plan."
+#~ msgstr "You've reached the channel limit for your BreadPlay plan."
+
+#: src/views/Destinations/DestinationForm.tsx:57
+msgid "You've reached the destination limit for this project. Upgrade your plan to add more destinations per project."
+msgstr "You've reached the destination limit for this project. Upgrade your plan to add more destinations per project."
+
+#: src/views/Projects/CreateProjectModal.tsx:39
+msgid "You've reached the project limit for your plan. Upgrade to create more."
+msgstr "You've reached the project limit for your plan. Upgrade to create more."
+
+#. placeholder {0}: PLAN_NAMES[billing.planTier] || billing.planTier
+#: src/views/Billing/index.tsx:368
+#~ msgid "Your {0} plan is active until {expiry}."
+#~ msgstr "Your {0} plan is active until {expiry}."
+
+#. placeholder {0}: PLAN_NAMES[billing.planTier] || billing.planTier
+#: src/views/Billing/index.tsx:511
+msgid "Your {0} plan is active until {untilDate}."
+msgstr "Your {0} plan is active until {untilDate}."
+
+#. placeholder {0}: formatDate(dialog.resp.enroll_expires_at)
+#: src/views/Settings/DataPlanes/index.tsx:157
+#~ msgid "Your data plane has been registered. Use the enrollment token below to connect your data plane binary. The token expires at <0>{0}</0>."
+#~ msgstr "Your data plane has been registered. Use the enrollment token below to connect your data plane binary. The token expires at <0>{0}</0>."
+
+#: src/views/Billing/index.tsx:126
+msgid "Your paid plan will auto-renew at the end of the current billing period."
+msgstr "Your paid plan will auto-renew at the end of the current billing period."
+
+#: src/views/Billing/index.tsx:107
+msgid "Your plan stays active until the end of the current billing period, then reverts to Free."
+msgstr "Your plan stays active until the end of the current billing period, then reverts to Free."
+
+#: src/views/Billing/index.tsx:386
+#~ msgid "Your plan will revert to Free on {expiry}."
+#~ msgstr "Your plan will revert to Free on {expiry}."
+
+#: src/views/Billing/index.tsx:529
+msgid "Your plan will revert to Free on {untilDate}."
+msgstr "Your plan will revert to Free on {untilDate}."
+
+#: src/views/Settings/index.tsx:50
+#~ msgid "Your username lets project admins find and add you."
+#~ msgstr "Your username lets project admins find and add you."
