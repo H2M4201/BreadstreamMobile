@@ -35,6 +35,12 @@ class LiveSessionController extends ChangeNotifier {
   /// Counts successful snapshots, so optimistic UI can tell when it is stale.
   int snapshotVersion = 0;
 
+  /// Data plane of the connected primary ingress, or null while there is none.
+  String? get livePrimaryServerId {
+    final p = session?.primary;
+    return p != null && p.connected ? p.dataPlaneId : null;
+  }
+
   SseConnection? _sse;
   bool _inFlight = false;
   bool _disposed = false;

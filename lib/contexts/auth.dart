@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter_appauth/flutter_appauth.dart';
 
 import '../utils/api.dart';
 import '../utils/auth.dart';
@@ -26,6 +27,9 @@ enum PlatformRole {
 
 bool roleAtLeast(PlatformRole? role, PlatformRole min) => role != null && role.index >= min.index;
 
+/// The user closed the browser sheet: not a failure worth reporting.
+bool isSignInCancelled(Object e) => e is FlutterAppAuthUserCancelledException;
+
 class Auth extends ChangeNotifier {
   Auth({required this.kinde, required this.api, this.retryDelay = const Duration(seconds: 1)}) {
     unawaited(_loadProfile());
@@ -41,9 +45,16 @@ class Auth extends ChangeNotifier {
   bool loading = true;
   bool profileError = false;
 
-  /// Set once the user signed out here, so the sign-in screen waits for a tap
-  /// instead of reopening the browser right away.
-  bool signedOut = false;
+  bool _autoSignIn = true;
+
+  /// True once per app run: the sign-in screen opens the browser by itself on a
+  /// cold start, then waits for a tap so signing out or cancelling never
+  /// bounces the user straight back into it.
+  bool takeAutoSignIn() {
+    final auto = _autoSignIn;
+    _autoSignIn = false;
+    return auto;
+  }
 
   int _attempt = 0;
   bool _disposed = false;
@@ -85,13 +96,11 @@ class Auth extends ChangeNotifier {
 
   Future<void> signIn() async {
     await kinde.signIn();
-    signedOut = false;
     await _loadProfile();
   }
 
   Future<void> register() async {
     await kinde.register();
-    signedOut = false;
     await _loadProfile();
   }
 
@@ -102,7 +111,7 @@ class Auth extends ChangeNotifier {
       // The local session is gone either way; only the browser step failed.
       debugPrint('sign-out: $e');
     }
-    signedOut = true;
+    _autoSignIn = false;
     await _loadProfile();
   }
 

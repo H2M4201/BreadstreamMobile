@@ -7,6 +7,8 @@ import '../contexts/scope.dart';
 import '../i18n.dart';
 import '../theme/palette.dart';
 import '../types/invite_link.dart';
+import '../views/invite/invite_claim_view.dart';
+import 'ui/confirm_dialog.dart';
 import 'ui/widgets.dart';
 
 class PendingInvitationsBell extends StatefulWidget {
@@ -56,6 +58,21 @@ class _PendingInvitationsBellState extends State<PendingInvitationsBell> {
     } catch (_) {
       // The invitation stays listed and can be answered again.
     }
+  }
+
+  /// Links shared by a member point at the web app, so they can be pasted here.
+  Future<void> _pasteLink(BuildContext sheet) async {
+    Navigator.pop(sheet);
+    final link = await prompt(
+      context,
+      title: t('Open an invite link'),
+      confirmLabel: t('Open'),
+      placeholder: 'https://…/#/invite/…',
+    );
+    if (link == null || link.isEmpty || !mounted) return;
+    final token = inviteTokenFrom(link);
+    if (token == null) return context.notify.error(t('This invitation link is invalid or has expired.'));
+    context.go('/invite/${Uri.encodeComponent(token)}');
   }
 
   void _open() {
@@ -117,6 +134,11 @@ class _PendingInvitationsBellState extends State<PendingInvitationsBell> {
                     ),
                   ),
                 ),
+              TextButton.icon(
+                onPressed: () => _pasteLink(context),
+                icon: const Icon(Icons.link, size: 18),
+                label: Text(t('Open an invite link')),
+              ),
               if (invitations.isNotEmpty)
                 TextButton(
                   onPressed: () {
