@@ -8,7 +8,7 @@ is unchanged.
 
 ## Run
 
-Needs Flutter 3.50.4 or later.
+Needs Flutter 3.50.4 or later. Android release builds need JDK 21.
 
 ```bash
 flutter pub get
